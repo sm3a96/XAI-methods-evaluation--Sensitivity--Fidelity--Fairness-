@@ -35,8 +35,10 @@ Detectors: Logistic Regression, Decision Tree, Random Forest and XGBoost. Datase
 | Script | Result |
 |---|---|
 | `run_model_performance.py` | detector performance |
-| `run_all_axes.py` | sensitivity and explanation robustness |
-| `rev_run.py`, `rev_checks.py` | five data splits, realistic noise, class changes, floors, results per class |
+| `run_all_axes.py`, `run_xgb_sens_robust.py` | sensitivity and explanation robustness |
+| `run_xgb_sigma_sweep.py` | XGBoost sensitivity at several noise levels |
+| `run_threshold_calibration.py` | agreement between two explanations of the same instance |
+| `rev_run.py`, `rev_core.py`, `rev_checks.py`, `rev_summary.py` | five data splits, realistic noise, class changes, floors, results per class |
 | `rev_data.py`, `rev_release_counts.py`, `rev_overlap.py` | data preparation, record counts, records in both training and test |
 | `rev_without_id_fields.py` | SIMARGL-2022 with and without the identifier fields |
 | `rev_extra.py` | LIME variants |
@@ -44,9 +46,9 @@ Detectors: Logistic Regression, Decision Tree, Random Forest and XGBoost. Datase
 | `run_feature_relevance.py` | measured feature relevance |
 | `run_fidelity_correction.py`, `run_fidelity_paired.py` | neighborhood and distributional fidelity |
 | `run_fidelity_grid.py` | fidelity parameter grid |
+| `run_df_floor_and_signs.py` | instances at the lower limit of distributional fidelity, sign counts |
 | `run_df_legacy_range.py`, `check_xgb_config.py` | range of the superseded measure, XGBoost learning rate |
 | `make_floats.py`, `rev_r2_tables.py`, `make_figures.py` | tables and figures from the result files |
-| `check_consistency.py`, `check_prose_numbers.py`, `check_claims.py` | checks of the paper's tables, numbers and win counts against the result files |
 
 ## Running
 
@@ -63,12 +65,12 @@ To run the experiments, download the two datasets, set `IDS_DATA` to the folder 
 
 ```
 export IDS_DATA=/path/to/datasets
+python rev_data.py cicids       # cleans the data once; the rev_ scripts read the result
+python rev_data.py simargl
 python run_model_performance.py --dataset simargl
 ```
 
 The folder needs `CICIDS2017_combined_dataset.csv` (the CICIDS-2017 flow files joined into one), `Simargelpreprocessed_dataset_with_original_labels.csv` (the normal, denial-of-service and malware records of SIMARGL-2022 with standardized numeric fields) and `Simargl2022/` (the released SIMARGL-2022 files).
-
-The three check scripts read the LaTeX source of the paper, which is not part of this repository. Set `MANUSCRIPT` to its path to run them.
 
 ## Authors
 

@@ -56,7 +56,7 @@ for name, model in build_models(a.seed).items():
 
     K = int(pd.Series(ytr).nunique())
 
-    # The manuscript evaluates ALL class predictions per instance, not only the
+    # All class predictions are evaluated per instance, not only the
     # predicted class. Both explainers return every class from one computation, so
     # this costs no extra model calls: we take the full (d, K) attribution matrix.
     def sv(x, _=None):

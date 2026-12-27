@@ -102,16 +102,16 @@ def shap_local_linear(explainer, x_row, background_mean, proba_at_x):
 
 def _distributional(P_true, P_sur):
     """
-    Distributional fidelity, corrected.
+    Distributional fidelity from the KL divergence.
 
-    The manuscript defined DF from the raw cross-entropy,
+    The superseded definition used the raw cross-entropy,
         DF = 1 - (1/log K) * H(P_true, P_sur).
     Cross-entropy of a distribution with itself is its entropy, not zero, so under
-    that definition a PERFECT surrogate scores 1 - H(P_true)/log K. The score is
+    that definition an exact surrogate scores 1 - H(P_true)/log K. The score is
     then governed by how confident the detector is rather than by how well the
     explanation reproduces it: a near-deterministic detector scores near 1 whatever
     the surrogate does, and an uncertain one is penalised even when the surrogate is
-    exact. Verified: _distributional_legacy(P, P) = 0.27 for a three-class P.
+    exact.
 
     We use the KL divergence instead, which is the cross-entropy with the true
     distribution's own entropy removed:

@@ -34,7 +34,7 @@ def main():
     logging.basicConfig(level=logging.INFO, format="%(message)s")
 
     log.info("=" * 70)
-    log.info("LEGACY DF ON AN EXACT SURROGATE  (Q = P, so any honest measure gives 1.0)")
+    log.info("LEGACY DF ON AN EXACT SURROGATE  (Q = P)")
     log.info("=" * 70)
     log.info("%-6s %-10s %-12s %-12s", "K", "max prob", "legacy DF", "corrected DF")
     analytic = {}
@@ -90,7 +90,7 @@ def main():
 
     log.info("")
     log.info("=" * 70)
-    log.info("CLAIM FOR THE ABSTRACT")
+    log.info("SUMMARY")
     log.info("  Analytically the legacy measure scores an exact surrogate anywhere in")
     log.info("  [0, 1]: 0 on a uniform detector, 1 on a one-hot one, at any K.")
     log.info("  K=3  span %.2f to %.2f;  K=11 span %.2f to %.2f",

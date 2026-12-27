@@ -148,5 +148,5 @@ add("without ids", "simargl", "", "sens cells SHAP ahead", (a.shap_cs > a.lime_c
 for (e, m), x in pd.read_csv(f"{R}/rev_simargl_accuracy_with_without_ids.csv").groupby(["dataset", "model"]).acc.mean().items(): add("without ids", e, m, "accuracy", 100 * x)
 
 pd.DataFrame(V, columns=["part", "ds", "model", "metric", "value"]).to_csv(f"{R}/rev_r2_values.csv", index=False)
-if __name__ == "__main__":                          # check_consistency.py compares these rows with the paper
+if __name__ == "__main__":
     for k in ("sources", "lime", "replace", "fid", "class"): open(f"{R}/../tables/rows_{k}.tex", "w").write("\n".join(T[k]) + "\n")

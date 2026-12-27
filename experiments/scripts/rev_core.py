@@ -44,6 +44,8 @@ def fitted(ds, seed, name, Xtr=None, ytr=None):
     p = os.path.join(CACHE, "models", f"{ds}_{seed}_{name}.joblib")
     if os.path.exists(p):
         return joblib.load(p)
+    if ytr is None:
+        A, _, ytr, *_ = load_split(ds, seed); Xtr = A.values
     os.makedirs(os.path.dirname(p), exist_ok=True)
     m = build_models(seed)[name].fit(Xtr, ytr)
     joblib.dump(m, p)

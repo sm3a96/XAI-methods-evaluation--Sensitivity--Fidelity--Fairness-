@@ -26,7 +26,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from run_fidelity_correction import build_models, load, explainer_for, OUT
 
 
-# The features the manuscript designates as operationally irrelevant.
+# The features the paper treats as operationally irrelevant.
 TARGETS = {
     "cicids": ["Destination Port", "Flow Duration", "Total Fwd Packets", "PSH Flag Count"],
     "simargl": ["L4_DST_PORT", "FLOW_DURATION_MILLISECONDS", "IN_PKTS", "TCP_FLAGS"],
@@ -34,7 +34,7 @@ TARGETS = {
 
 
 def resolve(cols, wanted):
-    """Match manuscript feature names against the real column names."""
+    """Match the feature names of the paper against the real column names."""
     norm = {c.strip().lower().replace(" ", "_"): c for c in cols}
     out = {}
     for w in wanted:

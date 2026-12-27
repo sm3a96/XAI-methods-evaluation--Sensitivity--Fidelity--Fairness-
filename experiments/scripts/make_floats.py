@@ -2,11 +2,7 @@
 """
 Generate the seed-42 tables of the paper from the result CSVs.
 
-Every number in the generated .tex comes from the CSV that computed it. The paper
-prints four pairs of these tables side by side as one table, so this script does not
-write into the manuscript; check_consistency.py builds the tables again and compares
-every row with the paper. If a CSV is missing this script REFUSES to emit a stale float
-rather than leaving an old number in place.
+Each table is built from its CSV and written to tables/. A table whose CSV is missing is skipped.
 
 Usage:  python make_floats.py            # writes tables/*.tex
 """
@@ -34,7 +30,7 @@ SHORT = {"DecisionTree": "DT", "LogisticRegression": "LR",
 
 def missing(path, what):
     print(f"  SKIP {what}: {os.path.basename(path)} not present -- "
-          f"refusing to emit a float from stale numbers", file=sys.stderr)
+          f"table skipped", file=sys.stderr)
 
 
 def _merged(prefix, dataset, seed):
@@ -42,8 +38,8 @@ def _merged(prefix, dataset, seed):
     Base run, with any per-model rerun overlaid on top.
 
     A rerun of a single model writes <prefix>_<dataset>_seed<seed>_<Model>.csv.
-    That row supersedes the same model in the base file, so a corrected model
-    never has to sit next to a stale one.
+    That row supersedes the same model in the base file, so each model
+    has one row.
     """
     import glob
     base = os.path.join(RES, f"{prefix}_{dataset}_seed{seed}.csv")
@@ -87,12 +83,12 @@ def fidelity_table(dataset, seed=42):
     df = df.set_index("model").reindex(ORDER).dropna(how="all")
 
     # Guard: a model sitting at the majority-class rate has not learned anything,
-    # and its explanation metrics are meaningless. Refuse to publish that row.
+    # and its explanation metrics are meaningless. The table is skipped.
     MAJORITY = {"cicids": 0.3291, "simargl": 0.3346}
     degenerate = [m for m, r in df.iterrows()
                   if abs(float(r["accuracy"]) - MAJORITY[dataset]) < 0.02]
     if degenerate:
-        print(f"  REFUSING to emit {dataset}: {', '.join(degenerate)} at majority-class "
+        print(f"  SKIP {dataset}: {', '.join(degenerate)} at majority-class "
               f"accuracy ({MAJORITY[dataset]}). Model did not train -- fix the "
               f"configuration and rerun.", file=sys.stderr)
         return
@@ -502,13 +498,11 @@ correct or incorrect on a given capture.}}}}
 
 def df_table(dataset, seed=42):
     """
-    Distributional fidelity, the contribution the manuscript defined but never reported.
+    Distributional fidelity.
 
-    DF is the KL-corrected form from Fidelity_corrected._distributional: a surrogate
-    that reproduces the detector exactly scores 1.0 on any detector. The manuscript's
-    original definition used the raw cross-entropy, whose score on an exact surrogate
-    is fixed by the detector's confidence rather than by the explanation; that defect
-    is quantified separately by run_df_legacy_range.py.
+    DF is the KL form from Fidelity_corrected._distributional: a surrogate that reproduces
+    the detector exactly scores 1.0 on any detector. run_df_legacy_range.py gives the values
+    of the superseded definition.
     """
     from scipy.stats import wilcoxon
     src = os.path.join(RES, f"fidelity_paired_{dataset}_seed{seed}.csv")

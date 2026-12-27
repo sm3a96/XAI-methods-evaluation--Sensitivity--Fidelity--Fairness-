@@ -40,9 +40,7 @@ model = build_models(a.seed)["XGBoost"]; model.fit(Xtr, ytr)
 acc = float((model.predict(Xte) == np.asarray(yte)).mean())
 print(f"[{a.dataset}] XGB accuracy = {acc:.4f}", flush=True)
 expl = explainer_for("XGBoost", model, Xtr.sample(200, random_state=a.seed))
-# Match XAI_Methods/LIME.py exactly, or these numbers are not comparable to the
-# main run: 5000 samples, discretisation ON, kernel width 0.75*sqrt(d).
-# (The manuscript states sqrt(d); the code uses 0.75*sqrt(d). The code is what ran.)
+# Same LIME settings as the main run: 5000 samples, discretization on, kernel width 0.75*sqrt(d).
 lime = LimeTabularExplainer(Xtr.values, mode="classification", feature_names=cols,
                             discretize_continuous=True,
                             kernel_width=np.sqrt(len(cols)) * 0.75,
