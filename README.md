@@ -49,6 +49,7 @@ Detectors: Logistic Regression, Decision Tree, Random Forest and XGBoost. Datase
 | `run_df_floor_and_signs.py` | instances at the lower limit of distributional fidelity, sign counts |
 | `run_df_legacy_range.py`, `check_xgb_config.py` | range of the superseded measure, XGBoost learning rate |
 | `make_floats.py`, `rev_r2_tables.py`, `make_figures.py` | tables and figures from the result files |
+| `check_consistency.py`, `check_prose_numbers.py`, `check_claims.py` | tables, numbers and win counts of the paper against the result files |
 
 ## Running
 
@@ -71,6 +72,8 @@ python run_model_performance.py --dataset simargl
 ```
 
 The folder needs `CICIDS2017_combined_dataset.csv` (the CICIDS-2017 flow files joined into one), `Simargelpreprocessed_dataset_with_original_labels.csv` (the normal, denial-of-service and malware records of SIMARGL-2022 with standardized numeric fields) and `Simargl2022/` (the released SIMARGL-2022 files).
+
+The three check scripts read the LaTeX source of the paper, which is not part of this repository. Set `MANUSCRIPT` to its path to run them.
 
 ## Authors
 
