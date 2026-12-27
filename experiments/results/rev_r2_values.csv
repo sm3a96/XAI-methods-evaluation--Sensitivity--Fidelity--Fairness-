@@ -1,0 +1,1130 @@
+part,ds,model,metric,value
+sources,cicids,DT,dp_pred,0.6985066666666666
+sources,cicids,DT,shap_cs,0.5388282672733361
+sources,cicids,DT,lime_cs,0.1894734420097623
+sources,cicids,DT,shap_cs_diff,0.4731973460758489
+sources,cicids,DT,lime_cs_diff,0.17642411580464754
+sources,cicids,DT,crn_cs,0.29834326523807947
+sources,cicids,DT,above,0.0
+sources,cicids,DT,shap_cs_pred,0.03980547553626457
+sources,cicids,DT,lime_cs_pred,0.21986142336351538
+sources,cicids,DT,shap_rho_pred,0.9605877897583142
+sources,cicids,DT,lime_rho_pred,0.32419611117035807
+sources,cicids,DT,shap_top5_pred,0.7213706666666667
+sources,cicids,DT,lime_top5_pred,0.4866133333333333
+sources,cicids,DT,floor_cs,0.568908335155756
+sources,cicids,DT,instances with a class change,706.0
+sources,cicids,LR,dp_pred,0.003833998296726955
+sources,cicids,LR,shap_cs,0.9998537730311939
+sources,cicids,LR,lime_cs,0.3258323781483709
+sources,cicids,LR,shap_cs_diff,0.9997733182409505
+sources,cicids,LR,lime_cs_diff,0.30021795174159965
+sources,cicids,LR,crn_cs,0.3866698461622297
+sources,cicids,LR,above,0.0
+sources,cicids,LR,shap_cs_pred,0.9998475173140731
+sources,cicids,LR,lime_cs_pred,0.37138981848089403
+sources,cicids,LR,shap_rho_pred,0.9952386373534294
+sources,cicids,LR,lime_rho_pred,0.4006274607727037
+sources,cicids,LR,shap_top5_pred,0.9754186666666665
+sources,cicids,LR,lime_top5_pred,0.33836266666666664
+sources,cicids,LR,floor_cs,0.7413680539431269
+sources,cicids,LR,instances with a class change,9.0
+sources,cicids,RF,dp_pred,0.503531619047619
+sources,cicids,RF,shap_cs,0.5810193694009861
+sources,cicids,RF,lime_cs,0.4717946688165128
+sources,cicids,RF,shap_cs_diff,0.5144731150605301
+sources,cicids,RF,lime_cs_diff,0.44592719363630956
+sources,cicids,RF,crn_cs,0.5002518616215926
+sources,cicids,RF,above,8.4
+sources,cicids,RF,shap_cs_pred,0.481410849795514
+sources,cicids,RF,lime_cs_pred,0.3866436514414916
+sources,cicids,RF,shap_rho_pred,0.8742150438688426
+sources,cicids,RF,lime_rho_pred,0.41286988605823466
+sources,cicids,RF,shap_top5_pred,0.5793546666666666
+sources,cicids,RF,lime_top5_pred,0.2747306666666667
+sources,cicids,RF,floor_cs,0.8382767438060826
+sources,cicids,RF,instances with a class change,414.0
+sources,cicids,XGB,dp_pred,0.6976395735824763
+sources,cicids,XGB,shap_cs,0.5475323561496945
+sources,cicids,XGB,lime_cs,0.23743327125955732
+sources,cicids,XGB,shap_cs_diff,0.4958230593313437
+sources,cicids,XGB,lime_cs_diff,0.23176311017603676
+sources,cicids,XGB,crn_cs,0.31073998750677223
+sources,cicids,XGB,above,0.0
+sources,cicids,XGB,shap_cs_pred,0.10722829475401396
+sources,cicids,XGB,lime_cs_pred,0.3074657066397364
+sources,cicids,XGB,shap_rho_pred,0.9501087834377333
+sources,cicids,XGB,lime_rho_pred,0.36617155851957806
+sources,cicids,XGB,shap_top5_pred,0.6104213333333333
+sources,cicids,XGB,lime_top5_pred,0.5503146666666667
+sources,cicids,XGB,floor_cs,0.6971079317350328
+sources,cicids,XGB,instances with a class change,692.0
+sources,simargl,DT,dp_pred,0.29101333333333335
+sources,simargl,DT,shap_cs,0.6644457246337336
+sources,simargl,DT,lime_cs,0.5067223326126757
+sources,simargl,DT,shap_cs_diff,-0.10881642118293926
+sources,simargl,DT,lime_cs_diff,0.30110078062263723
+sources,simargl,DT,crn_cs,0.5946270377528549
+sources,simargl,DT,above,28.933333333333337
+sources,simargl,DT,shap_cs_pred,0.49893093072209693
+sources,simargl,DT,lime_cs_pred,0.4344818681686
+sources,simargl,DT,shap_rho_pred,0.9995586752260021
+sources,simargl,DT,lime_rho_pred,0.12890871247272734
+sources,simargl,DT,shap_top5_pred,1.0
+sources,simargl,DT,lime_top5_pred,0.3581333333333333
+sources,simargl,DT,floor_cs,0.7208264521466405
+sources,simargl,DT,instances with a class change,278.0
+sources,simargl,LR,dp_pred,0.0002875383763806432
+sources,simargl,LR,shap_cs,0.9999302947900848
+sources,simargl,LR,lime_cs,0.6133516080989511
+sources,simargl,LR,shap_cs_diff,0.999887184095792
+sources,simargl,LR,lime_cs_diff,0.6635931280365541
+sources,simargl,LR,crn_cs,0.6186658598969162
+sources,simargl,LR,above,100.0
+sources,simargl,LR,shap_cs_pred,0.9999372528248509
+sources,simargl,LR,lime_cs_pred,0.6038175295182479
+sources,simargl,LR,shap_rho_pred,0.9973546261826163
+sources,simargl,LR,lime_rho_pred,0.7934644160699188
+sources,simargl,LR,shap_top5_pred,0.97704
+sources,simargl,LR,lime_top5_pred,0.704368
+sources,simargl,LR,floor_cs,0.9842489334402205
+sources,simargl,LR,instances with a class change,1.0
+sources,simargl,RF,dp_pred,0.19660426666666667
+sources,simargl,RF,shap_cs,0.7613779631672601
+sources,simargl,RF,lime_cs,0.6678562206903952
+sources,simargl,RF,shap_cs_diff,0.1410679848897928
+sources,simargl,RF,lime_cs_diff,0.53879795803257
+sources,simargl,RF,crn_cs,0.6759614019766946
+sources,simargl,RF,above,99.86666666666666
+sources,simargl,RF,shap_cs_pred,0.6630918456606638
+sources,simargl,RF,lime_cs_pred,0.5878609558629704
+sources,simargl,RF,shap_rho_pred,0.9495886898555458
+sources,simargl,RF,lime_rho_pred,0.5404406902799079
+sources,simargl,RF,shap_top5_pred,0.8527306666666666
+sources,simargl,RF,lime_top5_pred,0.7236106666666666
+sources,simargl,RF,floor_cs,0.976720282289136
+sources,simargl,RF,instances with a class change,251.0
+sources,simargl,XGB,dp_pred,0.26682534194336033
+sources,simargl,XGB,shap_cs,0.6204437308268809
+sources,simargl,XGB,lime_cs,0.5349457740105704
+sources,simargl,XGB,shap_cs_diff,0.07024358879198203
+sources,simargl,XGB,lime_cs_diff,0.38557357341156484
+sources,simargl,XGB,crn_cs,0.5456612406791252
+sources,simargl,XGB,above,98.93333333333332
+sources,simargl,XGB,shap_cs_pred,0.3321679451306723
+sources,simargl,XGB,lime_cs_pred,0.5158796772447936
+sources,simargl,XGB,shap_rho_pred,0.995546003615259
+sources,simargl,XGB,lime_rho_pred,0.40178929016998416
+sources,simargl,XGB,shap_top5_pred,0.9623413333333334
+sources,simargl,XGB,lime_top5_pred,0.676544
+sources,simargl,XGB,floor_cs,0.9711454714773502
+sources,simargl,XGB,instances with a class change,291.0
+sources,,,largest rise fixed seed,0.10886982322831718
+sources,,,largest CS fixed seed,0.6759614019766946
+sources,,,cells SHAP ahead cs_pred,5.0
+sources,,,split-cells of 40 SHAP ahead cs_pred,24.0
+sources,,,cells SHAP ahead rho_pred,8.0
+sources,,,split-cells of 40 SHAP ahead rho_pred,40.0
+sources,,,cells SHAP ahead top5_pred,8.0
+sources,,,split-cells of 40 SHAP ahead top5_pred,40.0
+sources,,,cells SHAP ahead of LIME with fixed seed,8.0
+sources,cicids,DT,realistic noise shap_cs_pred,0.8641761424824399
+sources,cicids,DT,realistic noise lime_cs_pred,0.6327754985157464
+sources,cicids,LR,realistic noise shap_cs_pred,0.9992091923168218
+sources,cicids,LR,realistic noise lime_cs_pred,0.8253546393506939
+sources,cicids,RF,realistic noise shap_cs_pred,0.9069585268507859
+sources,cicids,RF,realistic noise lime_cs_pred,0.8826822832376578
+sources,cicids,XGB,realistic noise shap_cs_pred,0.8960038367662267
+sources,cicids,XGB,realistic noise lime_cs_pred,0.8333297675498643
+sources,simargl,DT,realistic noise shap_cs_pred,0.9999025713709212
+sources,simargl,DT,realistic noise lime_cs_pred,0.7730197468821874
+sources,simargl,LR,realistic noise shap_cs_pred,0.9999926462626221
+sources,simargl,LR,realistic noise lime_cs_pred,0.9830434475738177
+sources,simargl,RF,realistic noise shap_cs_pred,0.9998732334219108
+sources,simargl,RF,realistic noise lime_cs_pred,0.9830214363734463
+sources,simargl,XGB,realistic noise shap_cs_pred,0.999576470486323
+sources,simargl,XGB,realistic noise lime_cs_pred,0.9742250094972388
+sources,,,cells SHAP ahead cs_pred realistic noise,8.0
+lime,,,noise values missing,80.0
+lime,cicids,DT,missing 43 no_discretisation,20.0
+lime,cicids,LR,missing 43 no_discretisation,20.0
+lime,cicids,RF,missing 43 no_discretisation,20.0
+lime,cicids,XGB,missing 43 no_discretisation,20.0
+lime,cicids,DT,SHAP floor,1.0
+lime,cicids,DT,SHAP noise,0.5312850112149129
+lime,cicids,DT,SHAP other,0.3176140597045015
+lime,cicids,LR,SHAP floor,1.0
+lime,cicids,LR,SHAP noise,0.999835688925226
+lime,cicids,LR,SHAP other,0.04777256437464463
+lime,cicids,RF,SHAP floor,1.0
+lime,cicids,RF,SHAP noise,0.5351869916003896
+lime,cicids,RF,SHAP other,0.1943474423385048
+lime,cicids,XGB,SHAP floor,1.0
+lime,cicids,XGB,SHAP noise,0.5074002497673659
+lime,cicids,XGB,SHAP other,0.39894194757711887
+lime,simargl,DT,SHAP floor,1.0
+lime,simargl,DT,SHAP noise,0.6744920468730039
+lime,simargl,DT,SHAP other,0.035227477313028235
+lime,simargl,LR,SHAP floor,1.0
+lime,simargl,LR,SHAP noise,0.9999233628544758
+lime,simargl,LR,SHAP other,0.007570346809886768
+lime,simargl,RF,SHAP floor,1.0
+lime,simargl,RF,SHAP noise,0.7335284581177913
+lime,simargl,RF,SHAP other,0.02296533496037483
+lime,simargl,XGB,SHAP floor,1.0
+lime,simargl,XGB,SHAP noise,0.6083812504447997
+lime,simargl,XGB,SHAP other,0.06285375636670064
+lime,cicids,DT,default floor,0.5577489754265766
+lime,cicids,DT,default noise,0.1964844281643572
+lime,cicids,DT,default other,0.09974216182410639
+lime,cicids,LR,default floor,0.7409704332279747
+lime,cicids,LR,default noise,0.3140287033010402
+lime,cicids,LR,default other,0.31019297957188513
+lime,cicids,RF,default floor,0.8200046641488641
+lime,cicids,RF,default noise,0.44032171804507547
+lime,cicids,RF,default other,0.048900740145329184
+lime,cicids,XGB,default floor,0.6905240903816252
+lime,cicids,XGB,default noise,0.21573606676904433
+lime,cicids,XGB,default other,0.138390348837869
+lime,simargl,DT,default floor,0.8318362385946519
+lime,simargl,DT,default noise,0.5818409922872938
+lime,simargl,DT,default other,0.022344391381678503
+lime,simargl,LR,default floor,0.9837993107822347
+lime,simargl,LR,default noise,0.6151461790910714
+lime,simargl,LR,default other,0.0830794717332572
+lime,simargl,RF,default floor,0.9787977548178891
+lime,simargl,RF,default noise,0.6213576006856496
+lime,simargl,RF,default other,0.029465276416282306
+lime,simargl,XGB,default floor,0.9744461016398525
+lime,simargl,XGB,default noise,0.42647225880148265
+lime,simargl,XGB,default other,0.05166764316182635
+lime,cicids,DT,samples_25000 floor,0.5852957380309101
+lime,cicids,DT,samples_25000 noise,0.19895044408199236
+lime,cicids,LR,samples_25000 floor,0.8221525209438444
+lime,cicids,LR,samples_25000 noise,0.32277321979497364
+lime,cicids,RF,samples_25000 floor,0.7538343763880151
+lime,cicids,RF,samples_25000 noise,0.4106997747228704
+lime,cicids,XGB,samples_25000 floor,0.7132087373238364
+lime,cicids,XGB,samples_25000 noise,0.21970351203858474
+lime,simargl,DT,samples_25000 floor,0.8878629292476204
+lime,simargl,DT,samples_25000 noise,0.621672691318471
+lime,simargl,LR,samples_25000 floor,0.9966886260786733
+lime,simargl,LR,samples_25000 noise,0.6231973884182208
+lime,simargl,RF,samples_25000 floor,0.9954681971928943
+lime,simargl,RF,samples_25000 noise,0.6328559584150781
+lime,simargl,XGB,samples_25000 floor,0.9945622903040571
+lime,simargl,XGB,samples_25000 noise,0.4346563867730859
+lime,cicids,DT,mean_of_10 floor,0.7941901212647611
+lime,cicids,DT,mean_of_10 noise,0.28780503468662644
+lime,cicids,LR,mean_of_10 floor,0.9561555545604794
+lime,cicids,LR,mean_of_10 noise,0.3905737128015696
+lime,cicids,RF,mean_of_10 floor,0.9732815097441295
+lime,cicids,RF,mean_of_10 noise,0.5232503184740336
+lime,cicids,XGB,mean_of_10 floor,0.892368187484865
+lime,cicids,XGB,mean_of_10 noise,0.2784084390585742
+lime,simargl,DT,mean_of_10 floor,0.928342310386594
+lime,simargl,DT,mean_of_10 noise,0.6387831683645927
+lime,simargl,LR,mean_of_10 floor,0.9982885945106991
+lime,simargl,LR,mean_of_10 noise,0.6264714570372824
+lime,simargl,RF,mean_of_10 floor,0.9978368260596009
+lime,simargl,RF,mean_of_10 noise,0.6380284512890174
+lime,simargl,XGB,mean_of_10 floor,0.9972872417346931
+lime,simargl,XGB,mean_of_10 noise,0.43830733520883725
+lime,cicids,DT,no_discretisation floor,0.6516996191562553
+lime,cicids,DT,no_discretisation noise,0.6488474937203088
+lime,cicids,DT,no_discretisation other,0.6601713310150712
+lime,cicids,LR,no_discretisation floor,0.870540683221974
+lime,cicids,LR,no_discretisation noise,0.8679256266303284
+lime,cicids,LR,no_discretisation other,0.8699421763618996
+lime,cicids,RF,no_discretisation floor,0.9575444570268985
+lime,cicids,RF,no_discretisation noise,0.9554216529265508
+lime,cicids,RF,no_discretisation other,0.9532141463117074
+lime,cicids,XGB,no_discretisation floor,0.7352494425489954
+lime,cicids,XGB,no_discretisation noise,0.7115634728449974
+lime,cicids,XGB,no_discretisation other,0.7213942758796508
+lime,simargl,DT,no_discretisation floor,0.98893731588547
+lime,simargl,DT,no_discretisation noise,0.9878236518581571
+lime,simargl,DT,no_discretisation other,0.9880097982363653
+lime,simargl,LR,no_discretisation floor,0.9973098152125852
+lime,simargl,LR,no_discretisation noise,0.9973312494585787
+lime,simargl,LR,no_discretisation other,0.9951703044717172
+lime,simargl,RF,no_discretisation floor,0.9940323229283149
+lime,simargl,RF,no_discretisation noise,0.9938935946060832
+lime,simargl,RF,no_discretisation other,0.9925161153509766
+lime,simargl,XGB,no_discretisation floor,0.9859240477380105
+lime,simargl,XGB,no_discretisation noise,0.9856205057806464
+lime,simargl,XGB,no_discretisation other,0.9838067236326368
+lime,,,largest rise samples_25000,0.039831699031177226
+lime,,,cells below SHAP samples_25000,8.0
+lime,,,largest rise mean_of_10,0.09132060652226923
+lime,,,cells below SHAP mean_of_10,8.0
+lime,,,cells no_discretisation above SHAP,6.0
+replace,cicids,,Destination Port changed flows share,36.4
+replace,cicids,DT,Destination Port dp,1.92
+replace,cicids,DT,Destination Port changed flows dp,5.274725274725275
+replace,cicids,DT,Destination Port flip,1.92
+replace,cicids,DT,Destination Port changed flows flip,5.274725274725275
+replace,cicids,LR,Destination Port dp,0.9349925766249916
+replace,cicids,LR,Destination Port changed flows dp,2.5686609247939325
+replace,cicids,LR,Destination Port flip,0.48
+replace,cicids,LR,Destination Port changed flows flip,1.3186813186813187
+replace,cicids,RF,Destination Port dp,1.4703999999999997
+replace,cicids,RF,Destination Port changed flows dp,4.0395604395604385
+replace,cicids,RF,Destination Port flip,0.4
+replace,cicids,RF,Destination Port changed flows flip,1.098901098901099
+replace,cicids,XGB,Destination Port dp,1.8931046390533441
+replace,cicids,XGB,Destination Port changed flows dp,5.20083692047622
+replace,cicids,XGB,Destination Port flip,1.7600000000000002
+replace,cicids,XGB,Destination Port changed flows flip,4.835164835164835
+replace,cicids,,Flow Duration changed flows share,100.0
+replace,cicids,DT,Flow Duration dp,3.7600000000000002
+replace,cicids,DT,Flow Duration changed flows dp,3.76
+replace,cicids,DT,Flow Duration flip,3.7600000000000002
+replace,cicids,DT,Flow Duration changed flows flip,3.76
+replace,cicids,LR,Flow Duration dp,0.39805293719969526
+replace,cicids,LR,Flow Duration changed flows dp,0.39805293719969526
+replace,cicids,LR,Flow Duration flip,0.4
+replace,cicids,LR,Flow Duration changed flows flip,0.4
+replace,cicids,RF,Flow Duration dp,3.811999999999999
+replace,cicids,RF,Flow Duration changed flows dp,3.8119999999999994
+replace,cicids,RF,Flow Duration flip,0.0
+replace,cicids,RF,Flow Duration changed flows flip,0.0
+replace,cicids,XGB,Flow Duration dp,0.23424185752868584
+replace,cicids,XGB,Flow Duration changed flows dp,0.23424185752868584
+replace,cicids,XGB,Flow Duration flip,0.08
+replace,cicids,XGB,Flow Duration changed flows flip,0.08
+replace,cicids,,Total Fwd Packets changed flows share,93.92
+replace,cicids,DT,Total Fwd Packets dp,0.0
+replace,cicids,DT,Total Fwd Packets changed flows dp,0.0
+replace,cicids,DT,Total Fwd Packets flip,0.0
+replace,cicids,DT,Total Fwd Packets changed flows flip,0.0
+replace,cicids,LR,Total Fwd Packets dp,0.6098163053988349
+replace,cicids,LR,Total Fwd Packets changed flows dp,0.6492933405013148
+replace,cicids,LR,Total Fwd Packets flip,0.24000000000000005
+replace,cicids,LR,Total Fwd Packets changed flows flip,0.2555366269165247
+replace,cicids,RF,Total Fwd Packets dp,3.0023999999999993
+replace,cicids,RF,Total Fwd Packets changed flows dp,3.196763202725723
+replace,cicids,RF,Total Fwd Packets flip,0.0
+replace,cicids,RF,Total Fwd Packets changed flows flip,0.0
+replace,cicids,XGB,Total Fwd Packets dp,0.21474997043609564
+replace,cicids,XGB,Total Fwd Packets changed flows dp,0.22865201281526373
+replace,cicids,XGB,Total Fwd Packets flip,0.16
+replace,cicids,XGB,Total Fwd Packets changed flows flip,0.17035775127768313
+replace,cicids,,PSH Flag Count changed flows share,41.839999999999996
+replace,cicids,DT,PSH Flag Count dp,18.240000000000002
+replace,cicids,DT,PSH Flag Count changed flows dp,43.59464627151051
+replace,cicids,DT,PSH Flag Count flip,18.240000000000002
+replace,cicids,DT,PSH Flag Count changed flows flip,43.59464627151051
+replace,cicids,LR,PSH Flag Count dp,22.821544141636203
+replace,cicids,LR,PSH Flag Count changed flows dp,54.544799573700296
+replace,cicids,LR,PSH Flag Count flip,25.36
+replace,cicids,LR,PSH Flag Count changed flows flip,60.61185468451243
+replace,cicids,RF,PSH Flag Count dp,6.730399999999999
+replace,cicids,RF,PSH Flag Count changed flows dp,16.086042065009558
+replace,cicids,RF,PSH Flag Count flip,0.0
+replace,cicids,RF,PSH Flag Count changed flows flip,0.0
+replace,cicids,XGB,PSH Flag Count dp,1.8929740381240836
+replace,cicids,XGB,PSH Flag Count changed flows dp,4.524316534713393
+replace,cicids,XGB,PSH Flag Count flip,1.28
+replace,cicids,XGB,PSH Flag Count changed flows flip,3.0592734225621414
+replace,simargl,,L4_DST_PORT changed flows share,54.853801169590646
+replace,simargl,DT,L4_DST_PORT dp,0.0
+replace,simargl,DT,L4_DST_PORT changed flows dp,0.0
+replace,simargl,DT,L4_DST_PORT flip,0.0
+replace,simargl,DT,L4_DST_PORT changed flows flip,0.0
+replace,simargl,LR,L4_DST_PORT dp,0.3884321748283199
+replace,simargl,LR,L4_DST_PORT changed flows dp,0.7081226214887282
+replace,simargl,LR,L4_DST_PORT flip,0.23391812865497075
+replace,simargl,LR,L4_DST_PORT changed flows flip,0.42643923240938164
+replace,simargl,RF,L4_DST_PORT dp,0.41988304093567247
+replace,simargl,RF,L4_DST_PORT changed flows dp,0.76545842217484
+replace,simargl,RF,L4_DST_PORT flip,0.0
+replace,simargl,RF,L4_DST_PORT changed flows flip,0.0
+replace,simargl,XGB,L4_DST_PORT dp,0.13816215141474802
+replace,simargl,XGB,L4_DST_PORT changed flows dp,0.25187343168360243
+replace,simargl,XGB,L4_DST_PORT flip,0.0
+replace,simargl,XGB,L4_DST_PORT changed flows flip,0.0
+replace,simargl,,FLOW_DURATION_MILLISECONDS changed flows share,99.76608187134502
+replace,simargl,DT,FLOW_DURATION_MILLISECONDS dp,0.0
+replace,simargl,DT,FLOW_DURATION_MILLISECONDS changed flows dp,0.0
+replace,simargl,DT,FLOW_DURATION_MILLISECONDS flip,0.0
+replace,simargl,DT,FLOW_DURATION_MILLISECONDS changed flows flip,0.0
+replace,simargl,LR,FLOW_DURATION_MILLISECONDS dp,0.23184869381708686
+replace,simargl,LR,FLOW_DURATION_MILLISECONDS changed flows dp,0.2323923015399874
+replace,simargl,LR,FLOW_DURATION_MILLISECONDS flip,0.11695906432748537
+replace,simargl,LR,FLOW_DURATION_MILLISECONDS changed flows flip,0.11723329425556858
+replace,simargl,RF,FLOW_DURATION_MILLISECONDS dp,0.4725146198830409
+replace,simargl,RF,FLOW_DURATION_MILLISECONDS changed flows dp,0.473622508792497
+replace,simargl,RF,FLOW_DURATION_MILLISECONDS flip,0.0
+replace,simargl,RF,FLOW_DURATION_MILLISECONDS changed flows flip,0.0
+replace,simargl,XGB,FLOW_DURATION_MILLISECONDS dp,0.05505135184839942
+replace,simargl,XGB,FLOW_DURATION_MILLISECONDS changed flows dp,0.055180428875007625
+replace,simargl,XGB,FLOW_DURATION_MILLISECONDS flip,0.0
+replace,simargl,XGB,FLOW_DURATION_MILLISECONDS changed flows flip,0.0
+replace,simargl,,IN_PKTS changed flows share,82.92397660818713
+replace,simargl,DT,IN_PKTS dp,0.0
+replace,simargl,DT,IN_PKTS changed flows dp,0.0
+replace,simargl,DT,IN_PKTS flip,0.0
+replace,simargl,DT,IN_PKTS changed flows flip,0.0
+replace,simargl,LR,IN_PKTS dp,0.04103430757620426
+replace,simargl,LR,IN_PKTS changed flows dp,0.04948424961587397
+replace,simargl,LR,IN_PKTS flip,0.0
+replace,simargl,LR,IN_PKTS changed flows flip,0.0
+replace,simargl,RF,IN_PKTS dp,0.14269005847953214
+replace,simargl,RF,IN_PKTS changed flows dp,0.1720733427362482
+replace,simargl,RF,IN_PKTS flip,0.0
+replace,simargl,RF,IN_PKTS changed flows flip,0.0
+replace,simargl,XGB,IN_PKTS dp,0.0002738328007926656
+replace,simargl,XGB,IN_PKTS changed flows dp,0.0003302215016611129
+replace,simargl,XGB,IN_PKTS flip,0.0
+replace,simargl,XGB,IN_PKTS changed flows flip,0.0
+replace,simargl,,TCP_FLAGS changed flows share,65.96491228070175
+replace,simargl,DT,TCP_FLAGS dp,0.0
+replace,simargl,DT,TCP_FLAGS changed flows dp,0.0
+replace,simargl,DT,TCP_FLAGS flip,0.0
+replace,simargl,DT,TCP_FLAGS changed flows flip,0.0
+replace,simargl,LR,TCP_FLAGS dp,0.21471715982893275
+replace,simargl,LR,TCP_FLAGS changed flows dp,0.3255020774002438
+replace,simargl,LR,TCP_FLAGS flip,0.23391812865497075
+replace,simargl,LR,TCP_FLAGS changed flows flip,0.3546099290780142
+replace,simargl,RF,TCP_FLAGS dp,0.5625730994152045
+replace,simargl,RF,TCP_FLAGS changed flows dp,0.8528368794326239
+replace,simargl,RF,TCP_FLAGS flip,0.0
+replace,simargl,RF,TCP_FLAGS changed flows flip,0.0
+replace,simargl,XGB,TCP_FLAGS dp,0.007977318345454535
+replace,simargl,XGB,TCP_FLAGS changed flows dp,0.012093275151353949
+replace,simargl,XGB,TCP_FLAGS flip,0.0
+replace,simargl,XGB,TCP_FLAGS changed flows flip,0.0
+replace,cicids,,largest dp,22.821544141636203
+replace,cicids,,largest flip,25.36
+replace,cicids,,largest flip changed flows,60.61185468451243
+replace,cicids,,largest dp changed flows,54.544799573700296
+replace,simargl,,largest dp,0.5625730994152045
+replace,simargl,,largest flip,0.23391812865497075
+replace,simargl,,largest flip changed flows,0.42643923240938164
+replace,simargl,,largest dp changed flows,0.8528368794326239
+replace,,,pairs SHAP ahead changed flows,31.0
+replace,,,pairs SHAP ahead fixed seed,22.0
+replace,,,pairs SHAP ahead,32.0
+permutation,simargl,DT,FLOW_DURATION_MILLISECONDS,0.0
+permutation,simargl,DT,IN_PKTS,0.0
+permutation,simargl,DT,L4_DST_PORT,0.0
+permutation,simargl,DT,TCP_FLAGS,0.0
+permutation,simargl,LR,FLOW_DURATION_MILLISECONDS,0.031128404669259997
+permutation,simargl,LR,IN_PKTS,0.054474708171204006
+permutation,simargl,LR,L4_DST_PORT,1.7354085603112839
+permutation,simargl,LR,TCP_FLAGS,0.031128404669259997
+permutation,simargl,RF,FLOW_DURATION_MILLISECONDS,0.0
+permutation,simargl,RF,IN_PKTS,0.0
+permutation,simargl,RF,L4_DST_PORT,0.0
+permutation,simargl,RF,TCP_FLAGS,0.0
+permutation,simargl,XGB,FLOW_DURATION_MILLISECONDS,0.0
+permutation,simargl,XGB,IN_PKTS,0.0
+permutation,simargl,XGB,L4_DST_PORT,0.0
+permutation,simargl,XGB,TCP_FLAGS,0.0
+permutation,simargl_noid,DT,FLOW_DURATION_MILLISECONDS,2.49027237354085
+permutation,simargl_noid,DT,IN_PKTS,2.723735408560306
+permutation,simargl_noid,DT,L4_DST_PORT,10.186770428015555
+permutation,simargl_noid,DT,TCP_FLAGS,0.23346303501945598
+permutation,simargl_noid,LR,FLOW_DURATION_MILLISECONDS,0.11673151750972398
+permutation,simargl_noid,LR,IN_PKTS,3.2840466926069976
+permutation,simargl_noid,LR,L4_DST_PORT,1.6264591439688658
+permutation,simargl_noid,LR,TCP_FLAGS,0.24902723735408602
+permutation,simargl_noid,RF,FLOW_DURATION_MILLISECONDS,1.0272373540856
+permutation,simargl_noid,RF,IN_PKTS,0.39688715953307
+permutation,simargl_noid,RF,L4_DST_PORT,0.9727626459143921
+permutation,simargl_noid,RF,TCP_FLAGS,0.07782101167315002
+permutation,simargl_noid,XGB,FLOW_DURATION_MILLISECONDS,1.229571984435796
+permutation,simargl_noid,XGB,IN_PKTS,0.18677042801556
+permutation,simargl_noid,XGB,L4_DST_PORT,7.634241245136184
+permutation,simargl_noid,XGB,TCP_FLAGS,0.07782101167315
+fid,cicids,DT,shap_nf,0.8613626786881186
+fid,cicids,DT,shap_tvf,0.2374947327846523
+fid,cicids,DT,shap_kl,9.486036547957822
+fid,cicids,DT,shap_kl_eps3,4.013032335178179
+fid,cicids,DT,lime_nf,0.9190446645275807
+fid,cicids,DT,lime_tvf,0.554745654901694
+fid,cicids,DT,lime_kl,1.0087583446970583
+fid,cicids,DT,lime_kl_eps3,0.8560339433271356
+fid,cicids,DT,const_nf,0.8590509173366316
+fid,cicids,DT,const_tvf,0.2247800453514739
+fid,cicids,DT,const_kl,16.065082899172694
+fid,cicids,DT,const_kl_eps3,5.349668448639986
+fid,cicids,DT,trunc_s,95.37414965986395
+fid,cicids,DT,trunc_l,0.272108843537415
+fid,cicids,DT,shap_neg,0.9972199546485261
+fid,cicids,DT,lime_neg,0.30316099773242633
+fid,cicids,DT,shap_tvf_raw,-1.6469034224353956
+fid,cicids,DT,lime_tvf_raw,0.5527949628582112
+fid,cicids,DT,shap_sub_nf,0.8613626786881186
+fid,cicids,DT,shap_sub_tvf,0.2374947327846523
+fid,cicids,DT,shap_t0.01_tvf,0.2299314508526546
+fid,cicids,DT,shap_t0.1_tvf,0.22855790887357905
+fid,cicids,DT,shap_t0.5_tvf,0.2243114743796955
+fid,cicids,DT,near_zero,0.21988900823487284
+fid,cicids,DT,shap_sumoff,0.0
+fid,cicids,DT,lime_sumoff,0.0
+fid,cicids,LR,shap_nf,0.9998132733634499
+fid,cicids,LR,shap_tvf,0.998973003498975
+fid,cicids,LR,shap_kl,0.00011633010865615756
+fid,cicids,LR,shap_kl_eps3,0.00011495404133126733
+fid,cicids,LR,lime_nf,0.9954410450618271
+fid,cicids,LR,lime_tvf,0.9749257478400493
+fid,cicids,LR,lime_kl,0.01899288672120265
+fid,cicids,LR,lime_kl_eps3,0.01887177011893428
+fid,cicids,LR,const_nf,0.9953187143464332
+fid,cicids,LR,const_tvf,0.9742529289053821
+fid,cicids,LR,const_kl,0.03228533291083261
+fid,cicids,LR,const_kl_eps3,0.03165787953550016
+fid,cicids,LR,trunc_s,0.0
+fid,cicids,LR,trunc_l,0.0
+fid,cicids,LR,shap_neg,0.0
+fid,cicids,LR,lime_neg,0.035904761904761905
+fid,cicids,LR,shap_tvf_raw,0.998973003498975
+fid,cicids,LR,lime_tvf_raw,0.9749188197621116
+fid,cicids,LR,shap_sub_nf,0.9938598666267054
+fid,cicids,LR,shap_sub_tvf,0.9662292664468797
+fid,cicids,LR,shap_t0.01_tvf,0.9948369252927846
+fid,cicids,LR,shap_t0.1_tvf,0.9891595079978694
+fid,cicids,LR,shap_t0.5_tvf,0.9779609662338766
+fid,cicids,LR,near_zero,0.2746509129967777
+fid,cicids,LR,shap_sumoff,0.0
+fid,cicids,LR,lime_sumoff,0.0
+fid,cicids,RF,shap_nf,0.9011698085139701
+fid,cicids,RF,shap_tvf,0.45643394682683497
+fid,cicids,RF,shap_kl,6.982157696475883
+fid,cicids,RF,shap_kl_eps3,2.1737048781326562
+fid,cicids,RF,lime_nf,0.9808410922964292
+fid,cicids,RF,lime_tvf,0.8946260076303612
+fid,cicids,RF,lime_kl,0.07066694616025677
+fid,cicids,RF,lime_kl_eps3,0.06561268709163613
+fid,cicids,RF,const_nf,0.8897240857555143
+fid,cicids,RF,const_tvf,0.3934824716553288
+fid,cicids,RF,const_kl,11.285978370545305
+fid,cicids,RF,const_kl_eps3,2.994977399577566
+fid,cicids,RF,trunc_s,90.70294784580499
+fid,cicids,RF,trunc_l,0.0
+fid,cicids,RF,shap_neg,0.9940907029478459
+fid,cicids,RF,lime_neg,0.04131065759637188
+fid,cicids,RF,shap_tvf_raw,-0.6019279637741473
+fid,cicids,RF,lime_tvf_raw,0.8946219694072545
+fid,cicids,RF,shap_sub_nf,0.9011698085139701
+fid,cicids,RF,shap_sub_tvf,0.45643394682683497
+fid,cicids,RF,shap_t0.01_tvf,0.4359285004078587
+fid,cicids,RF,shap_t0.1_tvf,0.4097604607047412
+fid,cicids,RF,shap_t0.5_tvf,0.396608578422871
+fid,cicids,RF,near_zero,0.21988900823487284
+fid,cicids,RF,shap_sumoff,0.0
+fid,cicids,RF,lime_sumoff,0.0
+fid,cicids,XGB,shap_nf,0.8509017022460261
+fid,cicids,XGB,shap_tvf,0.17995936235314353
+fid,cicids,XGB,shap_kl,13.41100279765538
+fid,cicids,XGB,shap_kl_eps3,5.371016461322219
+fid,cicids,XGB,lime_nf,0.9313925601768297
+fid,cicids,XGB,lime_tvf,0.6226590809725635
+fid,cicids,XGB,lime_kl,0.6684837785271271
+fid,cicids,XGB,lime_kl_eps3,0.6180348288935505
+fid,cicids,XGB,const_nf,0.8556143541133787
+fid,cicids,XGB,const_tvf,0.20587894377528615
+fid,cicids,XGB,const_kl,11.125215077522965
+fid,cicids,XGB,const_kl_eps3,5.315696784876035
+fid,cicids,XGB,trunc_s,96.19047619047619
+fid,cicids,XGB,trunc_l,0.0
+fid,cicids,XGB,shap_neg,0.0
+fid,cicids,XGB,lime_neg,0.5158140589569161
+fid,cicids,XGB,shap_tvf_raw,0.17995936235314353
+fid,cicids,XGB,lime_tvf_raw,0.6216748238375878
+fid,cicids,XGB,shap_sub_nf,0.8509017022460261
+fid,cicids,XGB,shap_sub_tvf,0.17995936235314353
+fid,cicids,XGB,shap_t0.01_tvf,0.20587734817008002
+fid,cicids,XGB,shap_t0.1_tvf,0.20612128897155796
+fid,cicids,XGB,shap_t0.5_tvf,0.20588905909848038
+fid,cicids,XGB,near_zero,0.21988900823487284
+fid,cicids,XGB,shap_sumoff,0.0
+fid,cicids,XGB,lime_sumoff,0.0
+fid,simargl,DT,shap_nf,0.7905963896697892
+fid,simargl,DT,shap_tvf,0.6858945845046838
+fid,simargl,DT,shap_kl,3.640763220957593
+fid,simargl,DT,shap_kl_eps3,1.652872170972913
+fid,simargl,DT,lime_nf,0.955357468063939
+fid,simargl,DT,lime_tvf,0.9330362020959084
+fid,simargl,DT,lime_kl,0.09523955697806616
+fid,simargl,DT,lime_kl_eps3,0.09326541910390332
+fid,simargl,DT,const_nf,0.801692007797271
+fid,simargl,DT,const_tvf,0.7025380116959064
+fid,simargl,DT,const_kl,6.164383853847991
+fid,simargl,DT,const_kl_eps3,2.052739825384121
+fid,simargl,DT,trunc_s,37.54385964912281
+fid,simargl,DT,trunc_l,0.0
+fid,simargl,DT,shap_neg,0.7901052631578948
+fid,simargl,DT,lime_neg,0.0011461988304093567
+fid,simargl,DT,shap_tvf_raw,0.632996126840896
+fid,simargl,DT,lime_tvf_raw,0.9330271284846008
+fid,simargl,DT,shap_sub_nf,0.7905963896697892
+fid,simargl,DT,shap_sub_tvf,0.6858945845046838
+fid,simargl,DT,shap_t0.01_tvf,0.6879265763573376
+fid,simargl,DT,shap_t0.1_tvf,0.6932245466053765
+fid,simargl,DT,shap_t0.5_tvf,0.6958300832559515
+fid,simargl,DT,near_zero,0.0036820446177171285
+fid,simargl,DT,shap_sumoff,0.0
+fid,simargl,DT,lime_sumoff,0.0
+fid,simargl,LR,shap_nf,1.0
+fid,simargl,LR,shap_tvf,1.0
+fid,simargl,LR,shap_kl,8.025000513334934e-20
+fid,simargl,LR,shap_kl_eps3,8.992073812214518e-20
+fid,simargl,LR,lime_nf,0.9991739251294574
+fid,simargl,LR,lime_tvf,0.9987608876941861
+fid,simargl,LR,lime_kl,0.000179950345410687
+fid,simargl,LR,lime_kl_eps3,0.0001802530248144165
+fid,simargl,LR,const_nf,0.9990054897583815
+fid,simargl,LR,const_tvf,0.9985082346375723
+fid,simargl,LR,const_kl,0.00026681927793917825
+fid,simargl,LR,const_kl_eps3,0.00026045520137556974
+fid,simargl,LR,trunc_s,0.0
+fid,simargl,LR,trunc_l,0.0
+fid,simargl,LR,shap_neg,0.0
+fid,simargl,LR,lime_neg,0.0
+fid,simargl,LR,shap_tvf_raw,1.0
+fid,simargl,LR,lime_tvf_raw,0.9987608876941861
+fid,simargl,LR,shap_sub_nf,0.9993067655343297
+fid,simargl,LR,shap_sub_tvf,0.9989601483014947
+fid,simargl,LR,shap_t0.01_tvf,0.9999667048363003
+fid,simargl,LR,shap_t0.1_tvf,0.9997099825403326
+fid,simargl,LR,shap_t0.5_tvf,0.9991001415602435
+fid,simargl,LR,near_zero,0.0569200779727095
+fid,simargl,LR,shap_sumoff,0.0
+fid,simargl,LR,lime_sumoff,0.0
+fid,simargl,RF,shap_nf,0.8393463672892884
+fid,simargl,RF,shap_tvf,0.7590195509339326
+fid,simargl,RF,shap_kl,2.514007048630265
+fid,simargl,RF,shap_kl_eps3,0.9619674136942138
+fid,simargl,RF,lime_nf,0.9601089146930825
+fid,simargl,RF,lime_tvf,0.9401633720396235
+fid,simargl,RF,lime_kl,0.028485041746598733
+fid,simargl,RF,lime_kl_eps3,0.027751704846822857
+fid,simargl,RF,const_nf,0.8403096296296295
+fid,simargl,RF,const_tvf,0.7604644444444445
+fid,simargl,RF,const_kl,4.496909448741699
+fid,simargl,RF,const_kl_eps3,1.3306706393220495
+fid,simargl,RF,trunc_s,36.0233918128655
+fid,simargl,RF,trunc_l,0.0
+fid,simargl,RF,shap_neg,0.8087017543859648
+fid,simargl,RF,lime_neg,0.007426900584795322
+fid,simargl,RF,shap_tvf_raw,0.7198724170997519
+fid,simargl,RF,lime_tvf_raw,0.940163049458052
+fid,simargl,RF,shap_sub_nf,0.8393463672892884
+fid,simargl,RF,shap_sub_tvf,0.7590195509339326
+fid,simargl,RF,shap_t0.01_tvf,0.7648177577735853
+fid,simargl,RF,shap_t0.1_tvf,0.7623742590509054
+fid,simargl,RF,shap_t0.5_tvf,0.7622658249730743
+fid,simargl,RF,near_zero,0.0036820446177171285
+fid,simargl,RF,shap_sumoff,0.0
+fid,simargl,RF,lime_sumoff,0.0
+fid,simargl,XGB,shap_nf,0.7906773374644247
+fid,simargl,XGB,shap_tvf,0.686016006196637
+fid,simargl,XGB,shap_kl,2.208255237667388
+fid,simargl,XGB,shap_kl_eps3,1.9477238251812377
+fid,simargl,XGB,lime_nf,0.938580950197608
+fid,simargl,XGB,lime_tvf,0.9078714252964121
+fid,simargl,XGB,lime_kl,0.09293292572369463
+fid,simargl,XGB,lime_kl_eps3,0.09231263714127079
+fid,simargl,XGB,const_nf,0.7922771860935672
+fid,simargl,XGB,const_tvf,0.6884157759485381
+fid,simargl,XGB,const_kl,2.1675567028689593
+fid,simargl,XGB,const_kl_eps3,1.9542500046403226
+fid,simargl,XGB,trunc_s,36.0233918128655
+fid,simargl,XGB,trunc_l,0.0
+fid,simargl,XGB,shap_neg,0.0
+fid,simargl,XGB,lime_neg,0.0016959064327485382
+fid,simargl,XGB,shap_tvf_raw,0.686016006196637
+fid,simargl,XGB,lime_tvf_raw,0.907868794281689
+fid,simargl,XGB,shap_sub_nf,0.7906773374644247
+fid,simargl,XGB,shap_sub_tvf,0.686016006196637
+fid,simargl,XGB,shap_t0.01_tvf,0.6875343607549416
+fid,simargl,XGB,shap_t0.1_tvf,0.688420009036489
+fid,simargl,XGB,shap_t0.5_tvf,0.6884217315309166
+fid,simargl,XGB,near_zero,0.0036820446177171285
+fid,simargl,XGB,shap_sumoff,0.0
+fid,simargl,XGB,lime_sumoff,0.0
+fid,,,cells LIME ahead nf,6.0
+fid,,,split-cells of 40 LIME ahead nf,30.0
+fid,,,cells LIME ahead tvf,6.0
+fid,,,split-cells of 40 LIME ahead tvf,30.0
+fid,,,cells LIME ahead kl,6.0
+fid,,,split-cells of 40 LIME ahead kl,30.0
+fid,,,cells LIME ahead kl_eps3,6.0
+fid,,,split-cells of 40 LIME ahead kl_eps3,30.0
+fid,,,cells LIME ahead tvf raw,6.0
+fid,,,largest TVF change tolerance 0.01,0.025917985816936495
+fid,,,cells LIME ahead tolerance 0.01,6.0
+fid,,,largest TVF change tolerance 0.1,0.046673486122093766
+fid,,,cells LIME ahead tolerance 0.1,6.0
+fid,,,largest TVF change tolerance 0.5,0.05982536840396396
+fid,,,cells LIME ahead tolerance 0.5,6.0
+fid,,,largest TVF change LIME repair,0.00195069204348286
+known,,,additive_nonlinear ratio,0.1224635360255592
+known,,,additive_nonlinear gradient,0.004689914041023299
+known,,,additive_nonlinear constant,0.08206353179655534
+known,,,interaction ratio,0.0228627421082513
+known,,,interaction gradient,0.0015825019696121502
+known,,,interaction constant,0.05124000125488655
+known,,,linear ratio,1.3100631690576846e-16
+known,,,linear gradient,1.1934897514720435e-16
+known,,,linear constant,0.1041482190036942
+known,,,step ratio,0.0525838324344427
+known,,,step gradient,0.0
+known,,,step constant,0.0
+class,cicids,,test records,157548.0
+class,simargl,,test records,514.0
+class,cicids,DT,accuracy five splits,99.8687384162287
+class,cicids,LR,accuracy five splits,97.95541676187574
+class,cicids,RF,accuracy five splits,99.88651077766777
+class,cicids,XGB,accuracy five splits,99.9181201919415
+class,simargl,DT,accuracy five splits,99.96108949416342
+class,simargl,LR,accuracy five splits,99.37743190661479
+class,simargl,RF,accuracy five splits,99.96108949416342
+class,simargl,XGB,accuracy five splits,100.0
+class,cicids,DT,recall Benign,99.73533333333333
+class,cicids,LR,recall Benign,94.16933333333333
+class,cicids,RF,recall Benign,99.826
+class,cicids,XGB,recall Benign,99.83466666666666
+class,cicids,,lowest recall Benign,94.16933333333333
+class,cicids,,Benign shap_cs,0.7991563074402003
+class,cicids,,Benign lime_cs,0.36359296272103914
+class,cicids,,Benign shap_cs_pred,0.8578310474498044
+class,cicids,,Benign lime_cs_pred,0.5218960132364802
+class,cicids,DT,recall DoS Hulk,99.9556455500916
+class,cicids,LR,recall DoS Hulk,99.7562433709382
+class,cicids,RF,recall DoS Hulk,99.95795969530421
+class,cicids,XGB,recall DoS Hulk,99.97801562048019
+class,cicids,,lowest recall DoS Hulk,99.7562433709382
+class,cicids,,DoS Hulk shap_cs,0.5797291962020663
+class,cicids,,DoS Hulk lime_cs,0.262844616780767
+class,cicids,,DoS Hulk shap_cs_pred,0.12543375052264955
+class,cicids,,DoS Hulk lime_cs_pred,0.2544132180952833
+class,cicids,DT,recall PortScan,99.87227482933274
+class,cicids,LR,recall PortScan,99.76877339792998
+class,cicids,RF,recall PortScan,99.88622183072745
+class,cicids,XGB,recall PortScan,99.93540336196139
+class,cicids,,lowest recall PortScan,99.76877339792998
+class,cicids,,PortScan shap_cs,0.7394582764222581
+class,cicids,,PortScan lime_cs,0.38555028383111756
+class,cicids,,PortScan shap_cs_pred,0.42452433393192895
+class,cicids,,PortScan lime_cs_pred,0.321881596728698
+class,cicids,DT,recall DDoS,99.98802239291759
+class,cicids,LR,recall DDoS,99.890118474157
+class,cicids,RF,recall DDoS,99.9744824892592
+class,cicids,XGB,recall DDoS,99.99427157922146
+class,cicids,,lowest recall DDoS,99.890118474157
+class,cicids,,DDoS shap_cs,0.6124939627393546
+class,cicids,,DDoS lime_cs,0.26116673393703177
+class,cicids,,DDoS shap_cs_pred,0.36221319907493965
+class,cicids,,DDoS lime_cs_pred,0.270560497287919
+class,cicids,DT,recall DoS GoldenEye,99.66947504860661
+class,cicids,LR,recall DoS GoldenEye,93.95333765392093
+class,cicids,RF,recall DoS GoldenEye,99.65651328580688
+class,cicids,XGB,recall DoS GoldenEye,99.73428386260532
+class,cicids,,lowest recall DoS GoldenEye,93.95333765392093
+class,cicids,,DoS GoldenEye shap_cs,0.6381094142280036
+class,cicids,,DoS GoldenEye lime_cs,0.2889649853529134
+class,cicids,,DoS GoldenEye shap_cs_pred,0.5182150191445958
+class,cicids,,DoS GoldenEye lime_cs_pred,0.23910994428079207
+class,cicids,DT,recall FTP-Patator,99.87640449438202
+class,cicids,LR,recall FTP-Patator,99.62921348314606
+class,cicids,RF,recall FTP-Patator,99.95505617977528
+class,cicids,XGB,recall FTP-Patator,99.95505617977528
+class,cicids,,lowest recall FTP-Patator,99.62921348314606
+class,cicids,,FTP-Patator shap_cs,0.6954263226089604
+class,cicids,,FTP-Patator lime_cs,0.33129551929748247
+class,cicids,,FTP-Patator shap_cs_pred,0.5136894051207748
+class,cicids,,FTP-Patator lime_cs_pred,0.1240646574828578
+class,cicids,DT,recall SSH-Patator,99.97929606625259
+class,cicids,LR,recall SSH-Patator,91.26293995859214
+class,cicids,RF,recall SSH-Patator,99.71014492753622
+class,cicids,XGB,recall SSH-Patator,99.85507246376811
+class,cicids,,lowest recall SSH-Patator,91.26293995859214
+class,cicids,,SSH-Patator shap_cs,0.7337205262900492
+class,cicids,,SSH-Patator lime_cs,0.3900350116176109
+class,cicids,,SSH-Patator shap_cs_pred,0.5902899084779734
+class,cicids,,SSH-Patator lime_cs_pred,0.24422615462540742
+class,cicids,DT,recall DoS slowloris,99.19504643962848
+class,cicids,LR,recall DoS slowloris,90.47678018575851
+class,cicids,RF,recall DoS slowloris,99.36842105263158
+class,cicids,XGB,recall DoS slowloris,99.25696594427245
+class,cicids,,lowest recall DoS slowloris,90.47678018575851
+class,cicids,,DoS slowloris shap_cs,0.6956395356645629
+class,cicids,,DoS slowloris lime_cs,0.33517320561462444
+class,cicids,,DoS slowloris shap_cs_pred,0.6537456769845039
+class,cicids,,DoS slowloris lime_cs_pred,0.20061150658745033
+class,cicids,DT,recall DoS Slowhttptest,99.28571428571429
+class,cicids,LR,recall DoS Slowhttptest,93.4438775510204
+class,cicids,RF,recall DoS Slowhttptest,99.28571428571429
+class,cicids,XGB,recall DoS Slowhttptest,99.33673469387756
+class,cicids,,lowest recall DoS Slowhttptest,93.4438775510204
+class,cicids,,DoS Slowhttptest shap_cs,0.7019877113342287
+class,cicids,,DoS Slowhttptest lime_cs,0.3653334522791715
+class,cicids,,DoS Slowhttptest shap_cs_pred,0.7085815214716632
+class,cicids,,DoS Slowhttptest lime_cs_pred,0.24056139965651796
+class,cicids,DT,recall Bot,96.17747440273038
+class,cicids,LR,recall Bot,8.703071672354948
+class,cicids,RF,recall Bot,96.1433447098976
+class,cicids,XGB,recall Bot,98.5665529010239
+class,cicids,,lowest recall Bot,8.703071672354948
+class,cicids,,Bot shap_cs,0.7405238684693837
+class,cicids,,Bot lime_cs,0.38789111968915824
+class,cicids,,Bot shap_cs_pred,0.4451586958583683
+class,cicids,,Bot lime_cs_pred,0.3366464273134805
+class,cicids,DT,recall Web Attack Brute Force,98.68480725623583
+class,cicids,LR,recall Web Attack Brute Force,61.17913832199547
+class,cicids,RF,recall Web Attack Brute Force,98.68480725623583
+class,cicids,XGB,recall Web Attack Brute Force,98.4126984126984
+class,cicids,,lowest recall Web Attack Brute Force,61.17913832199547
+class,cicids,,Web Attack Brute Force shap_cs,0.6292763110346147
+class,cicids,,Web Attack Brute Force lime_cs,0.3640210378323768
+class,cicids,,Web Attack Brute Force shap_cs_pred,0.47104261349069426
+class,cicids,,Web Attack Brute Force lime_cs_pred,0.21922321346345766
+class,cicids,,class-detector pairs,44.0
+class,cicids,,pairs SHAP ahead,44.0
+class,cicids,,pairs SHAP ahead predicted,31.0
+class,simargl,DT,recall Normal,99.88372093023256
+class,simargl,LR,recall Normal,98.59853121175031
+class,simargl,RF,recall Normal,100.0
+class,simargl,XGB,recall Normal,100.0
+class,simargl,,lowest recall Normal,98.59853121175031
+class,simargl,,Normal shap_cs,0.8908742624002541
+class,simargl,,Normal lime_cs,0.6260895952854427
+class,simargl,,Normal shap_cs_pred,0.7900151527273336
+class,simargl,,Normal lime_cs_pred,0.6872484944729511
+class,simargl,DT,recall Denial of Service,100.0
+class,simargl,LR,recall Denial of Service,99.53284373725009
+class,simargl,RF,recall Denial of Service,99.88304093567251
+class,simargl,XGB,recall Denial of Service,100.0
+class,simargl,,lowest recall Denial of Service,99.53284373725009
+class,simargl,,Denial of Service shap_cs,0.42239469691954956
+class,simargl,,Denial of Service lime_cs,0.4729468021518763
+class,simargl,,Denial of Service shap_cs_pred,0.10153566887578469
+class,simargl,,Denial of Service lime_cs_pred,0.232738860090054
+class,simargl,DT,recall Malware,100.0
+class,simargl,LR,recall Malware,100.0
+class,simargl,RF,recall Malware,100.0
+class,simargl,XGB,recall Malware,100.0
+class,simargl,,lowest recall Malware,100.0
+class,simargl,,Malware shap_cs,0.9691694492705643
+class,simargl,,Malware lime_cs,0.6455955730760402
+class,simargl,,Malware shap_cs_pred,0.9689974964447401
+class,simargl,,Malware lime_cs_pred,0.6968667831624696
+class,simargl,,class-detector pairs,12.0
+class,simargl,,pairs SHAP ahead,9.0
+class,simargl,,pairs SHAP ahead predicted,8.0
+sign,cicids,DT,sens wins,150.0
+sign,cicids,DT,sens losses,0.0
+sign,cicids,DT,sens p,1.401298464324817e-45
+sign,cicids,DT,sens median diff,0.2976862034071516
+mcnemar,cicids,DT,SHAP only 0.88,1.0
+mcnemar,cicids,DT,LIME only 0.88,0.0
+mcnemar,cicids,DT,p 0.88,1.0
+mcnemar,cicids,DT,SHAP only 0.9,1.0
+mcnemar,cicids,DT,LIME only 0.9,0.0
+mcnemar,cicids,DT,p 0.9,1.0
+mcnemar,cicids,DT,SHAP only 0.92,1.0
+mcnemar,cicids,DT,LIME only 0.92,0.0
+mcnemar,cicids,DT,p 0.92,1.0
+sign,cicids,DT,rob Destination Port wins,250.0
+sign,cicids,DT,rob Destination Port losses,0.0
+sign,cicids,DT,rob Destination Port p,1.105429575052089e-75
+sign,cicids,DT,rob Flow Duration wins,250.0
+sign,cicids,DT,rob Flow Duration losses,0.0
+sign,cicids,DT,rob Flow Duration p,1.105429575052089e-75
+sign,cicids,DT,rob PSH Flag Count wins,250.0
+sign,cicids,DT,rob PSH Flag Count losses,0.0
+sign,cicids,DT,rob PSH Flag Count p,1.105429575052089e-75
+sign,cicids,DT,rob Total Fwd Packets wins,250.0
+sign,cicids,DT,rob Total Fwd Packets losses,0.0
+sign,cicids,DT,rob Total Fwd Packets p,1.105429575052089e-75
+sign,cicids,DT,NF LIME wins,440.0
+sign,cicids,DT,NF SHAP wins,1.0
+sign,cicids,DT,NF ties,0.0
+sign,cicids,DT,NF p,1.5567690082783872e-130
+sign,cicids,DT,NF median LIME-SHAP,0.059956177303903235
+sign,cicids,DT,NF mean LIME-SHAP,0.058905212306372155
+sign,cicids,DT,DF LIME wins,438.0
+sign,cicids,DT,DF SHAP wins,0.0
+sign,cicids,DT,DF ties,3.0
+sign,cicids,DT,DF p,2.817681462947307e-132
+sign,cicids,DT,DF median LIME-SHAP,0.5227000692647605
+sign,cicids,DT,DF mean LIME-SHAP,0.5233228680840121
+sign,cicids,LR,sens wins,150.0
+sign,cicids,LR,sens losses,0.0
+sign,cicids,LR,sens p,1.401298464324817e-45
+sign,cicids,LR,sens median diff,0.6357274287340795
+mcnemar,cicids,LR,SHAP only 0.88,150.0
+mcnemar,cicids,LR,LIME only 0.88,0.0
+mcnemar,cicids,LR,p 0.88,1.401298464324817e-45
+mcnemar,cicids,LR,SHAP only 0.9,150.0
+mcnemar,cicids,LR,LIME only 0.9,0.0
+mcnemar,cicids,LR,p 0.9,1.401298464324817e-45
+mcnemar,cicids,LR,SHAP only 0.92,150.0
+mcnemar,cicids,LR,LIME only 0.92,0.0
+mcnemar,cicids,LR,p 0.92,1.401298464324817e-45
+sign,cicids,LR,rob Destination Port wins,237.0
+sign,cicids,LR,rob Destination Port losses,13.0
+sign,cicids,LR,rob Destination Port p,2.0367281879018056e-54
+sign,cicids,LR,rob Flow Duration wins,250.0
+sign,cicids,LR,rob Flow Duration losses,0.0
+sign,cicids,LR,rob Flow Duration p,1.105429575052089e-75
+sign,cicids,LR,rob PSH Flag Count wins,250.0
+sign,cicids,LR,rob PSH Flag Count losses,0.0
+sign,cicids,LR,rob PSH Flag Count p,1.105429575052089e-75
+sign,cicids,LR,rob Total Fwd Packets wins,250.0
+sign,cicids,LR,rob Total Fwd Packets losses,0.0
+sign,cicids,LR,rob Total Fwd Packets p,1.105429575052089e-75
+sign,cicids,LR,NF LIME wins,141.0
+sign,cicids,LR,NF SHAP wins,295.0
+sign,cicids,LR,NF ties,5.0
+sign,cicids,LR,NF p,1.3148591415084658e-13
+sign,cicids,LR,NF median LIME-SHAP,-2.0508522152740127e-06
+sign,cicids,LR,NF mean LIME-SHAP,2.0128140594358737e-05
+sign,cicids,LR,DF LIME wins,136.0
+sign,cicids,LR,DF SHAP wins,297.0
+sign,cicids,LR,DF ties,8.0
+sign,cicids,LR,DF p,7.271247706481115e-15
+sign,cicids,LR,DF median LIME-SHAP,-1.0509365332977971e-05
+sign,cicids,LR,DF mean LIME-SHAP,0.013682239672785066
+sign,cicids,RF,sens wins,146.0
+sign,cicids,RF,sens losses,4.0
+sign,cicids,RF,sens p,2.91790991940877e-38
+sign,cicids,RF,sens median diff,0.10568225066315437
+mcnemar,cicids,RF,SHAP only 0.88,1.0
+mcnemar,cicids,RF,LIME only 0.88,0.0
+mcnemar,cicids,RF,p 0.88,1.0
+mcnemar,cicids,RF,SHAP only 0.9,1.0
+mcnemar,cicids,RF,LIME only 0.9,0.0
+mcnemar,cicids,RF,p 0.9,1.0
+mcnemar,cicids,RF,SHAP only 0.92,0.0
+mcnemar,cicids,RF,LIME only 0.92,0.0
+mcnemar,cicids,RF,p 0.92,1.0
+sign,cicids,RF,rob Destination Port wins,248.0
+sign,cicids,RF,rob Destination Port losses,2.0
+sign,cicids,RF,rob Destination Port p,3.468395834683434e-71
+sign,cicids,RF,rob Flow Duration wins,250.0
+sign,cicids,RF,rob Flow Duration losses,0.0
+sign,cicids,RF,rob Flow Duration p,1.105429575052089e-75
+sign,cicids,RF,rob PSH Flag Count wins,249.0
+sign,cicids,RF,rob PSH Flag Count losses,1.0
+sign,cicids,RF,rob PSH Flag Count p,2.7746282333807432e-73
+sign,cicids,RF,rob Total Fwd Packets wins,250.0
+sign,cicids,RF,rob Total Fwd Packets losses,0.0
+sign,cicids,RF,rob Total Fwd Packets p,1.105429575052089e-75
+sign,cicids,RF,NF LIME wins,441.0
+sign,cicids,RF,NF SHAP wins,0.0
+sign,cicids,RF,NF ties,0.0
+sign,cicids,RF,NF p,3.522101828684134e-133
+sign,cicids,RF,NF median LIME-SHAP,0.08155904094641775
+sign,cicids,RF,NF mean LIME-SHAP,0.08039710887493116
+sign,cicids,RF,DF LIME wins,441.0
+sign,cicids,RF,DF SHAP wins,0.0
+sign,cicids,RF,DF ties,0.0
+sign,cicids,RF,DF p,3.522101828684134e-133
+sign,cicids,RF,DF median LIME-SHAP,0.9692847892077174
+sign,cicids,RF,DF mean LIME-SHAP,0.9506480782126825
+sign,cicids,XGB,sens wins,150.0
+sign,cicids,XGB,sens losses,0.0
+sign,cicids,XGB,sens p,1.401298464324817e-45
+sign,cicids,XGB,sens median diff,0.37137282219534834
+mcnemar,cicids,XGB,SHAP only 0.88,1.0
+mcnemar,cicids,XGB,LIME only 0.88,0.0
+mcnemar,cicids,XGB,p 0.88,1.0
+mcnemar,cicids,XGB,SHAP only 0.9,1.0
+mcnemar,cicids,XGB,LIME only 0.9,0.0
+mcnemar,cicids,XGB,p 0.9,1.0
+mcnemar,cicids,XGB,SHAP only 0.92,0.0
+mcnemar,cicids,XGB,LIME only 0.92,0.0
+mcnemar,cicids,XGB,p 0.92,1.0
+sign,cicids,XGB,rob Destination Port wins,247.0
+sign,cicids,XGB,rob Destination Port losses,3.0
+sign,cicids,XGB,rob Destination Port p,2.878954254955859e-69
+sign,cicids,XGB,rob Flow Duration wins,250.0
+sign,cicids,XGB,rob Flow Duration losses,0.0
+sign,cicids,XGB,rob Flow Duration p,1.105429575052089e-75
+sign,cicids,XGB,rob PSH Flag Count wins,250.0
+sign,cicids,XGB,rob PSH Flag Count losses,0.0
+sign,cicids,XGB,rob PSH Flag Count p,1.105429575052089e-75
+sign,cicids,XGB,rob Total Fwd Packets wins,250.0
+sign,cicids,XGB,rob Total Fwd Packets losses,0.0
+sign,cicids,XGB,rob Total Fwd Packets p,1.105429575052089e-75
+sign,cicids,XGB,NF LIME wins,402.0
+sign,cicids,XGB,NF SHAP wins,39.0
+sign,cicids,XGB,NF ties,0.0
+sign,cicids,XGB,NF p,4.596632425553963e-77
+sign,cicids,XGB,NF median LIME-SHAP,0.08751260064009159
+sign,cicids,XGB,NF mean LIME-SHAP,0.08206004190354359
+sign,cicids,XGB,DF LIME wins,441.0
+sign,cicids,XGB,DF SHAP wins,0.0
+sign,cicids,XGB,DF ties,0.0
+sign,cicids,XGB,DF p,3.522101828684134e-133
+sign,cicids,XGB,DF median LIME-SHAP,0.7027142679105035
+sign,cicids,XGB,DF mean LIME-SHAP,0.7068782947755797
+sign,simargl,DT,sens wins,121.0
+sign,simargl,DT,sens losses,29.0
+sign,simargl,DT,sens p,1.4617211813693968e-14
+sign,simargl,DT,sens median diff,0.14521195505642698
+mcnemar,simargl,DT,SHAP only 0.88,47.0
+mcnemar,simargl,DT,LIME only 0.88,0.0
+mcnemar,simargl,DT,p 0.88,1.4210854715202004e-14
+mcnemar,simargl,DT,SHAP only 0.9,47.0
+mcnemar,simargl,DT,LIME only 0.9,0.0
+mcnemar,simargl,DT,p 0.9,1.4210854715202004e-14
+mcnemar,simargl,DT,SHAP only 0.92,48.0
+mcnemar,simargl,DT,LIME only 0.92,0.0
+mcnemar,simargl,DT,p 0.92,7.105427357601002e-15
+sign,simargl,DT,rob FLOW_DURATION_MILLISECONDS wins,171.0
+sign,simargl,DT,rob FLOW_DURATION_MILLISECONDS losses,0.0
+sign,simargl,DT,rob FLOW_DURATION_MILLISECONDS p,6.681911775230489e-52
+sign,simargl,DT,rob IN_PKTS wins,171.0
+sign,simargl,DT,rob IN_PKTS losses,0.0
+sign,simargl,DT,rob IN_PKTS p,6.681911775230489e-52
+sign,simargl,DT,rob L4_DST_PORT wins,171.0
+sign,simargl,DT,rob L4_DST_PORT losses,0.0
+sign,simargl,DT,rob L4_DST_PORT p,6.681911775230489e-52
+sign,simargl,DT,rob TCP_FLAGS wins,171.0
+sign,simargl,DT,rob TCP_FLAGS losses,0.0
+sign,simargl,DT,rob TCP_FLAGS p,6.681911775230489e-52
+sign,simargl,DT,NF LIME wins,165.0
+sign,simargl,DT,NF SHAP wins,6.0
+sign,simargl,DT,NF ties,0.0
+sign,simargl,DT,NF p,2.2025131461464928e-41
+sign,simargl,DT,NF median LIME-SHAP,0.012277193782445961
+sign,simargl,DT,NF mean LIME-SHAP,0.04620411175089128
+sign,simargl,DT,DF LIME wins,171.0
+sign,simargl,DT,DF SHAP wins,0.0
+sign,simargl,DT,DF ties,0.0
+sign,simargl,DT,DF p,6.681911775230489e-52
+sign,simargl,DT,DF median LIME-SHAP,0.022352334571006383
+sign,simargl,DT,DF mean LIME-SHAP,0.2094717899260478
+sign,simargl,LR,sens wins,150.0
+sign,simargl,LR,sens losses,0.0
+sign,simargl,LR,sens p,1.401298464324817e-45
+sign,simargl,LR,sens median diff,0.43326953211145575
+mcnemar,simargl,LR,SHAP only 0.88,150.0
+mcnemar,simargl,LR,LIME only 0.88,0.0
+mcnemar,simargl,LR,p 0.88,1.401298464324817e-45
+mcnemar,simargl,LR,SHAP only 0.9,150.0
+mcnemar,simargl,LR,LIME only 0.9,0.0
+mcnemar,simargl,LR,p 0.9,1.401298464324817e-45
+mcnemar,simargl,LR,SHAP only 0.92,150.0
+mcnemar,simargl,LR,LIME only 0.92,0.0
+mcnemar,simargl,LR,p 0.92,1.401298464324817e-45
+sign,simargl,LR,rob FLOW_DURATION_MILLISECONDS wins,164.0
+sign,simargl,LR,rob FLOW_DURATION_MILLISECONDS losses,7.0
+sign,simargl,LR,rob FLOW_DURATION_MILLISECONDS p,5.225431564385079e-40
+sign,simargl,LR,rob IN_PKTS wins,171.0
+sign,simargl,LR,rob IN_PKTS losses,0.0
+sign,simargl,LR,rob IN_PKTS p,6.681911775230489e-52
+sign,simargl,LR,rob L4_DST_PORT wins,160.0
+sign,simargl,LR,rob L4_DST_PORT losses,11.0
+sign,simargl,LR,rob L4_DST_PORT p,4.726935179641606e-35
+sign,simargl,LR,rob TCP_FLAGS wins,170.0
+sign,simargl,LR,rob TCP_FLAGS losses,1.0
+sign,simargl,LR,rob TCP_FLAGS p,1.1492888253396441e-49
+sign,simargl,LR,NF LIME wins,5.0
+sign,simargl,LR,NF SHAP wins,166.0
+sign,simargl,LR,NF ties,0.0
+sign,simargl,LR,NF p,7.910334321358305e-43
+sign,simargl,LR,NF median LIME-SHAP,-0.00012661600138164086
+sign,simargl,LR,NF mean LIME-SHAP,-0.0003258437623631808
+sign,simargl,LR,DF LIME wins,6.0
+sign,simargl,LR,DF SHAP wins,165.0
+sign,simargl,LR,DF ties,0.0
+sign,simargl,LR,DF p,2.2025131461464928e-41
+sign,simargl,LR,DF median LIME-SHAP,-1.9986360193402497e-05
+sign,simargl,LR,DF mean LIME-SHAP,0.00016408944160373
+sign,simargl,RF,sens wins,101.0
+sign,simargl,RF,sens losses,49.0
+sign,simargl,RF,sens p,2.6269069412203377e-05
+sign,simargl,RF,sens median diff,0.25028311623646804
+mcnemar,simargl,RF,SHAP only 0.88,97.0
+mcnemar,simargl,RF,LIME only 0.88,0.0
+mcnemar,simargl,RF,p 0.88,1.262177448353619e-29
+mcnemar,simargl,RF,SHAP only 0.9,89.0
+mcnemar,simargl,RF,LIME only 0.9,0.0
+mcnemar,simargl,RF,p 0.9,3.2311742677852644e-27
+mcnemar,simargl,RF,SHAP only 0.92,86.0
+mcnemar,simargl,RF,LIME only 0.92,0.0
+mcnemar,simargl,RF,p 0.92,2.5849394142282115e-26
+sign,simargl,RF,rob FLOW_DURATION_MILLISECONDS wins,171.0
+sign,simargl,RF,rob FLOW_DURATION_MILLISECONDS losses,0.0
+sign,simargl,RF,rob FLOW_DURATION_MILLISECONDS p,6.681911775230489e-52
+sign,simargl,RF,rob IN_PKTS wins,171.0
+sign,simargl,RF,rob IN_PKTS losses,0.0
+sign,simargl,RF,rob IN_PKTS p,6.681911775230489e-52
+sign,simargl,RF,rob L4_DST_PORT wins,169.0
+sign,simargl,RF,rob L4_DST_PORT losses,2.0
+sign,simargl,RF,rob L4_DST_PORT p,9.82708764783148e-48
+sign,simargl,RF,rob TCP_FLAGS wins,170.0
+sign,simargl,RF,rob TCP_FLAGS losses,1.0
+sign,simargl,RF,rob TCP_FLAGS p,1.1492888253396441e-49
+sign,simargl,RF,NF LIME wins,171.0
+sign,simargl,RF,NF SHAP wins,0.0
+sign,simargl,RF,NF ties,0.0
+sign,simargl,RF,NF p,6.681911775230489e-52
+sign,simargl,RF,NF median LIME-SHAP,0.0095785428263222
+sign,simargl,RF,NF mean LIME-SHAP,0.10700282653555791
+sign,simargl,RF,DF LIME wins,171.0
+sign,simargl,RF,DF SHAP wins,0.0
+sign,simargl,RF,DF ties,0.0
+sign,simargl,RF,DF p,6.681911775230489e-52
+sign,simargl,RF,DF median LIME-SHAP,0.2194908856877834
+sign,simargl,RF,DF mean LIME-SHAP,0.45736222229655826
+sign,simargl,XGB,sens wins,150.0
+sign,simargl,XGB,sens losses,0.0
+sign,simargl,XGB,sens p,1.401298464324817e-45
+sign,simargl,XGB,sens median diff,0.25481066105042255
+mcnemar,simargl,XGB,SHAP only 0.88,2.0
+mcnemar,simargl,XGB,LIME only 0.88,0.0
+mcnemar,simargl,XGB,p 0.88,0.5
+mcnemar,simargl,XGB,SHAP only 0.9,1.0
+mcnemar,simargl,XGB,LIME only 0.9,0.0
+mcnemar,simargl,XGB,p 0.9,1.0
+mcnemar,simargl,XGB,SHAP only 0.92,0.0
+mcnemar,simargl,XGB,LIME only 0.92,0.0
+mcnemar,simargl,XGB,p 0.92,1.0
+sign,simargl,XGB,rob FLOW_DURATION_MILLISECONDS wins,171.0
+sign,simargl,XGB,rob FLOW_DURATION_MILLISECONDS losses,0.0
+sign,simargl,XGB,rob FLOW_DURATION_MILLISECONDS p,6.681911775230489e-52
+sign,simargl,XGB,rob IN_PKTS wins,171.0
+sign,simargl,XGB,rob IN_PKTS losses,0.0
+sign,simargl,XGB,rob IN_PKTS p,6.681911775230489e-52
+sign,simargl,XGB,rob L4_DST_PORT wins,169.0
+sign,simargl,XGB,rob L4_DST_PORT losses,2.0
+sign,simargl,XGB,rob L4_DST_PORT p,9.82708764783148e-48
+sign,simargl,XGB,rob TCP_FLAGS wins,171.0
+sign,simargl,XGB,rob TCP_FLAGS losses,0.0
+sign,simargl,XGB,rob TCP_FLAGS p,6.681911775230489e-52
+sign,simargl,XGB,NF LIME wins,128.0
+sign,simargl,XGB,NF SHAP wins,43.0
+sign,simargl,XGB,NF ties,0.0
+sign,simargl,XGB,NF p,5.3002595578101185e-11
+sign,simargl,XGB,NF median LIME-SHAP,0.012494814249803032
+sign,simargl,XGB,NF mean LIME-SHAP,0.12036886857970443
+sign,simargl,XGB,DF LIME wins,171.0
+sign,simargl,XGB,DF SHAP wins,0.0
+sign,simargl,XGB,DF ties,0.0
+sign,simargl,XGB,DF p,6.681911775230489e-52
+sign,simargl,XGB,DF median LIME-SHAP,0.7099209469299439
+sign,simargl,XGB,DF mean LIME-SHAP,0.5611679374738411
+sign,,,largest p sens,2.6269069412203377e-05
+sign,,,largest p rob,4.726935179641606e-35
+sign,,,largest p NF,5.3002595578101185e-11
+sign,,,largest p DF,7.271247706481115e-15
+sign,,,rob pairs SHAP ahead,32.0
+without ids,simargl,,sens cells SHAP ahead,4.0
+without ids,simargl,,rob pairs SHAP ahead,15.0
+without ids,simargl,,NF cells LIME ahead,3.0
+without ids,simargl,DT,accuracy,99.96108949416342
+without ids,simargl,LR,accuracy,99.37743190661479
+without ids,simargl,RF,accuracy,99.96108949416342
+without ids,simargl,XGB,accuracy,100.0
+without ids,simargl_noid,DT,accuracy,97.93774319066146
+without ids,simargl_noid,LR,accuracy,91.78988326848248
+without ids,simargl_noid,RF,accuracy,99.3385214007782
+without ids,simargl_noid,XGB,accuracy,98.71595330739298

@@ -1,0 +1,2 @@
+dataset,model,n_classes,accuracy,n,sigma,legacy_shap_mean,legacy_shap_sd,corrected_shap_mean,corrected_shap_sd,corrected_lime_mean,corrected_lime_sd,secs,corrected_lime_advantage
+cicids,XGBoost,11,0.9992,441,0.05,0.9999999734838838,1.0012978579581364e-08,0.8552118173642371,0.0463212618555705,0.9372718592677807,0.025599071542711984,299.0,0.0821

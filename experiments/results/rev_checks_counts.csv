@@ -1,0 +1,8 @@
+claim,split_cells,of,all_splits,on_average,cells
+Gaussian noise: SHAP CS higher,38,40,7,8,8
+same class: SHAP CS higher,40,40,8,8,8
+real1: SHAP CS higher,40,40,8,8,8
+real05: SHAP CS higher,40,40,8,8,8
+"fidelity, nonlinear: LIME NF higher",30,30,6,6,6
+"fidelity, linear: SHAP NF higher",10,10,2,2,2
+robustness: SHAP CS higher,158,160,31,32,32

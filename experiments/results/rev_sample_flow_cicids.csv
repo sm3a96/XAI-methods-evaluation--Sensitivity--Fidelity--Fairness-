@@ -1,0 +1,42 @@
+dataset,step,label,n
+cicids,raw,BENIGN,2273097
+cicids,raw,DoS Hulk,231073
+cicids,raw,PortScan,158930
+cicids,raw,DDoS,128027
+cicids,raw,DoS GoldenEye,10293
+cicids,raw,FTP-Patator,7938
+cicids,raw,SSH-Patator,5897
+cicids,raw,DoS slowloris,5796
+cicids,raw,DoS Slowhttptest,5499
+cicids,raw,Bot,1966
+cicids,raw,Web Attack � Brute Force,1507
+cicids,raw,Web Attack � XSS,652
+cicids,raw,Infiltration,36
+cicids,raw,Web Attack � Sql Injection,21
+cicids,raw,Heartbleed,11
+cicids,cleaned_deduplicated,BENIGN,2096484
+cicids,cleaned_deduplicated,DoS Hulk,172849
+cicids,cleaned_deduplicated,DDoS,128016
+cicids,cleaned_deduplicated,PortScan,90819
+cicids,cleaned_deduplicated,DoS GoldenEye,10286
+cicids,cleaned_deduplicated,FTP-Patator,5933
+cicids,cleaned_deduplicated,DoS slowloris,5385
+cicids,cleaned_deduplicated,DoS Slowhttptest,5228
+cicids,cleaned_deduplicated,SSH-Patator,3219
+cicids,cleaned_deduplicated,Bot,1953
+cicids,cleaned_deduplicated,Web Attack � Brute Force,1470
+cicids,cleaned_deduplicated,Web Attack � XSS,652
+cicids,cleaned_deduplicated,Infiltration,36
+cicids,cleaned_deduplicated,Web Attack � Sql Injection,21
+cicids,cleaned_deduplicated,Heartbleed,11
+cicids,classes_ge_1000,BENIGN,2096484
+cicids,classes_ge_1000,DoS Hulk,172849
+cicids,classes_ge_1000,DDoS,128016
+cicids,classes_ge_1000,PortScan,90819
+cicids,classes_ge_1000,DoS GoldenEye,10286
+cicids,classes_ge_1000,FTP-Patator,5933
+cicids,classes_ge_1000,DoS slowloris,5385
+cicids,classes_ge_1000,DoS Slowhttptest,5228
+cicids,classes_ge_1000,SSH-Patator,3219
+cicids,classes_ge_1000,Bot,1953
+cicids,classes_ge_1000,Web Attack � Brute Force,1470

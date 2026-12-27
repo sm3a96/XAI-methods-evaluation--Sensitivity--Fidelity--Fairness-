@@ -1,0 +1,7 @@
+dataset,step,label,n
+simargl,raw,Denial of Service,5138973
+simargl,raw,Normal,5138973
+simargl,raw,Malware,571
+simargl,cleaned_deduplicated,Denial of Service,5138973
+simargl,cleaned_deduplicated,Normal,5138973
+simargl,cleaned_deduplicated,Malware,571

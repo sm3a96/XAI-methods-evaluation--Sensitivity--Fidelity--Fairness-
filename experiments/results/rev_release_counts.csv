@@ -1,0 +1,41 @@
+dataset,step,label,n
+simargl,release,Denial of Service,6425161
+simargl,release,Malware,571
+simargl,release,Normal,19552134
+simargl,release,Port Scanning,4170392
+simargl,release,TOTAL,30148258
+simargl,release,FILES,20
+cicids,used,TOTAL,525158
+cicids,train,TOTAL,367610
+cicids,test,TOTAL,157548
+cicids,used,BENIGN,100000
+cicids,used,Bot,1953
+cicids,used,DDoS,128016
+cicids,used,DoS GoldenEye,10286
+cicids,used,DoS Hulk,172849
+cicids,used,DoS Slowhttptest,5228
+cicids,used,DoS slowloris,5385
+cicids,used,FTP-Patator,5933
+cicids,used,PortScan,90819
+cicids,used,SSH-Patator,3219
+cicids,used,Web Attack � Brute Force,1470
+cicids,test,BENIGN,30000
+cicids,test,Bot,586
+cicids,test,DDoS,38405
+cicids,test,DoS GoldenEye,3086
+cicids,test,DoS Hulk,51855
+cicids,test,DoS Slowhttptest,1568
+cicids,test,DoS slowloris,1615
+cicids,test,FTP-Patator,1780
+cicids,test,PortScan,27246
+cicids,test,SSH-Patator,966
+cicids,test,Web Attack � Brute Force,441
+simargl,used,TOTAL,1713
+simargl,train,TOTAL,1199
+simargl,test,TOTAL,514
+simargl,used,Denial of Service,571
+simargl,used,Malware,571
+simargl,used,Normal,571
+simargl,test,Denial of Service,171
+simargl,test,Malware,171
+simargl,test,Normal,172

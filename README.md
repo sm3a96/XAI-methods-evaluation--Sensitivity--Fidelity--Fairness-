@@ -1,63 +1,78 @@
 # Beyond Black-Box Detection: A Three-Dimensional Framework for Evaluating Explainable AI in Network Intrusion Detection Systems
 
-## Overview
+This repository holds the code and the result files of the paper. We evaluate SHAP and LIME on network intrusion detectors along three dimensions.
 
-This repository provides a comprehensive evaluation framework for assessing Explainable AI (XAI) methods in Network Intrusion Detection Systems (IDS). We systematically evaluate SHAP and LIME across three critical dimensions: **sensitivity**, **fairness**, and **fidelity**.
+![Framework overview](Models/Framwork_1.png)
 
-Key finding: No single XAI method universally dominates. Method selection must be model-specific.
+| Dimension | Question | Metrics |
+|---|---|---|
+| **Sensitivity** | Does the explanation stay stable under small input noise? | MAD, cosine similarity (CS), standard deviation |
+| **Explanation robustness** | Does it stay unchanged when an operationally irrelevant feature is altered? | MAD, CS |
+| **Fidelity** | How closely does the local surrogate reproduce the detector's probabilities? | Neighborhood fidelity, distributional fidelity, total variation, KL divergence |
 
-![Framework Overview](Models/Framwork_1.png)
+Detectors: Logistic Regression, Decision Tree, Random Forest and XGBoost. Datasets: CICIDS-2017 and SIMARGL-2022.
 
-## Framework
+## Main results
 
-Our three-dimensional evaluation assesses:
+- SHAP has the higher mean CS on all eight model-dataset cells under input noise, averaged over the classes, and in all 32 feature tests of explanation robustness.
+- LIME is the closer local surrogate on six of the eight cells. The two exceptions are the linear detectors, where the methods are almost equal.
+- On CICIDS-2017, Random Forest and XGBoost rank Destination Port first in permutation importance, so whether a feature is irrelevant has to be measured on each detector.
 
-| Dimension | Description | Metrics |
-|-----------|-------------|---------|
-| **Sensitivity** | Explanation stability under input perturbations | MAD, Cosine Similarity, Standard Deviation |
-| **Fairness** | Robustness to sensitive/irrelevant features | Explanation-level bias detection |
-| **Fidelity** | Faithfulness to underlying model behavior | Neighborhood Fidelity (NF), Distributional Fidelity (DF) |
+## Layout
 
-## Key Results
+| Folder | Content |
+|---|---|
+| `experiments/scripts` | the scripts behind every table and result figure |
+| `experiments/data` | dataset cleaning, balancing and the seed-42 split |
+| `experiments/results` | the result files, most of them per instance |
+| `experiments/tables` | rows of the tables that average over several data splits |
+| `Models`, `XAI_Methods`, `XAI_Evaluation_Metrices` | the original notebooks and metric code |
 
-- **SHAP**: Near-perfect stability (100% for linear models), superior fairness (Cohen's d up to 5.18)
-- **LIME**: Better fidelity for Random Forest (up to 21% improvement)
-- All results achieve statistical significance (p < 10⁻¹⁸)
+`XAI_Evaluation_Metrices/Fidelity.py` is the original fidelity protocol. The paper shows why it cannot register disagreement with the detector; use `experiments/scripts/Fidelity_corrected.py`.
 
-## Datasets
+## Scripts
 
-Evaluated on two benchmark IDS datasets:
+| Script | Result |
+|---|---|
+| `run_model_performance.py` | detector performance |
+| `run_all_axes.py` | sensitivity and explanation robustness |
+| `rev_run.py`, `rev_checks.py` | five data splits, realistic noise, class changes, floors, results per class |
+| `rev_data.py`, `rev_release_counts.py`, `rev_overlap.py` | data preparation, record counts, records in both training and test |
+| `rev_without_id_fields.py` | SIMARGL-2022 with and without the identifier fields |
+| `rev_extra.py` | LIME variants |
+| `rev_validity.py` | functions with known gradients |
+| `run_feature_relevance.py` | measured feature relevance |
+| `run_fidelity_correction.py`, `run_fidelity_paired.py` | neighborhood and distributional fidelity |
+| `run_fidelity_grid.py` | fidelity parameter grid |
+| `run_df_legacy_range.py`, `check_xgb_config.py` | range of the superseded measure, XGBoost learning rate |
+| `make_floats.py`, `rev_r2_tables.py`, `make_figures.py` | tables and figures from the result files |
+| `check_consistency.py`, `check_prose_numbers.py`, `check_claims.py` | checks of the paper's tables, numbers and win counts against the result files |
 
-- **CICIDS-2017**: Canadian Institute for Cybersecurity dataset
-- **SIMARGL-2022**: Modern network intrusion dataset
+## Running
 
-## Classifiers
-
-Four ML classifiers evaluated:
-- Logistic Regression (LR)
-- Decision Tree (DT)
-- Random Forest (RF)
-- XGBoost (XGB)
-
-## Requirements
+Python 3.10 with the packages in `requirements.txt`.
 
 ```
-numpy
-pandas
-scikit-learn
-shap
-lime
-scipy
-joblib
-xgboost
+pip install -r requirements.txt
+cd experiments/scripts
+python make_floats.py        # tables, from the stored result files
+python make_figures.py       # figures, from the stored result files
 ```
 
+To run the experiments, download the two datasets, set `IDS_DATA` to the folder that holds them, and start for example
 
+```
+export IDS_DATA=/path/to/datasets
+python run_model_performance.py --dataset simargl
+```
+
+The folder needs `CICIDS2017_combined_dataset.csv` (the CICIDS-2017 flow files joined into one), `Simargelpreprocessed_dataset_with_original_labels.csv` (the normal, denial-of-service and malware records of SIMARGL-2022 with standardized numeric fields) and `Simargl2022/` (the released SIMARGL-2022 files).
+
+The three check scripts read the LaTeX source of the paper, which is not part of this repository. Set `MANUSCRIPT` to its path to run them.
 
 ## Authors
 
-- **Ismail Bibers** - Purdue University
-- **Mustafa Abdallah** - Purdue University
+Ismail Bibers and Mustafa Abdallah, Purdue University
 
 ## License
 
