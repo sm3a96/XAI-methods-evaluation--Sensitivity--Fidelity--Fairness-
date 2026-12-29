@@ -126,14 +126,14 @@ def fidelity_table(dataset, seed=42):
 % Do not edit by hand. Re-run make_floats.py after any rerun.
 \\begin{{table*}}[!tbp]
 \\centering
-\\caption{{\\new{{Neighbourhood fidelity on {pretty} under the corrected protocol.
+\\caption{{\\new{{Neighbourhood fidelity on {pretty} under our protocol.
 Both surrogates are built from a single explanation at $\\mathbf{{x}}$ and scored on
 held-out perturbations ($\\sigma={sig}$, $n={n}$ instances). The winner is the method favoured
 by the majority of paired differences, the quantity the Wilcoxon signed-rank tests reported in
 Section~\\ref{{subsec:statistical_validation}} are computed on; ``Instances'' gives that majority.
 On the linear detectors the mean difference and the paired majority favour different methods,
 so we decide by the paired majority and report the mean difference beside it. Bold marks the
-winner. The final column shows the value produced by the superseded protocol, in which SHAP
+winner. The final column shows the value produced by the summed-attribution protocol, in which SHAP
 attributions were recomputed at every perturbed point and passed through an unconditional
 softmax; for the tree models that quantity is fixed by the class count ($K={K}$) and carries no
 information about the explanation.}}}}
@@ -141,7 +141,7 @@ information about the explanation.}}}}
 \\resizebox{{\\linewidth}}{{!}}{{%
 \\begin{{tabular}}{{lcccccc}}
 \\toprule
-\\textbf{{Model}} & \\textbf{{SHAP}} & \\textbf{{LIME}} & \\textbf{{LIME adv.}} & \\textbf{{Winner}} & \\textbf{{Instances}} & \\textbf{{Superseded SHAP}} \\\\
+\\textbf{{Model}} & \\textbf{{SHAP}} & \\textbf{{LIME}} & \\textbf{{LIME adv.}} & \\textbf{{Winner}} & \\textbf{{Instances}} & \\textbf{{Summed SHAP}} \\\\
 \\midrule
 {body}
 \\bottomrule
@@ -803,11 +803,11 @@ def sigma_sweep_table(dataset, seed=42):
 \\centering
 \\small
 \\caption{{\\new{{Mean cosine similarity across perturbation magnitudes on {pretty}, all four
-detectors, computed on the corrected models. SHAP holds the higher value at every magnitude on every
+detectors. SHAP holds the higher value at every magnitude on every
 detector, so the sensitivity ordering is not an artefact of the $\\sigma$ we chose. Both methods
 decline as $\\sigma$ grows, which is expected: a wider neighbourhood is harder for any explanation to
 track.}}}}
-\\label{{tab:comment3_{ds}}}
+\\label{{tab:sigma_sweep_{ds}}}
 \\resizebox{{\\linewidth}}{{!}}{{%%
 \\begin{{tabular}}{{llcccc}}
 \\hline

@@ -37,7 +37,7 @@ for d in DS:
                    f"tab:relevance_{d}": f"tab_relevance_{d}", f"tab:statval_sens_{d}": f"tab_statval_sens_{d}",
                    f"tab:statval_fair_{d}": f"tab_statval_rob_{d}"})
 # two fresh tables printed side by side: label -> (file name stem, shared leading columns, columns per dataset)
-PAIRED = {"tab:cicids_performance": ("tab_performance", 1, 4), "tab:comment3_cicids": ("tab_sigma", 2, 4),
+PAIRED = {"tab:cicids_performance": ("tab_performance", 1, 4), "tab:sigma_sweep": ("tab_sigma", 2, 4),
           "tab:statval_fid_cicids": ("tab_statval_fid", 1, 4), "tab:fidelity_sensitivity_cicids": ("tab_grid", 1, 4)}
 # tables over several splits: label -> rows file
 SPLIT = {"tab:added_checks": "rows_checks", "tab:sources": "rows_sources", "tab:lime_variants": "rows_lime",
