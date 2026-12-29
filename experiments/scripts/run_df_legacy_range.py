@@ -1,7 +1,7 @@
 #!/usr/bin/env python
-"""What the superseded DF definition scores an exact surrogate.
+"""What the cross-entropy DF definition scores an exact surrogate.
 
-Superseded definition:  DF = 1 - H(P, Q) / log K,  H = cross-entropy
+Cross-entropy definition:  DF = 1 - H(P, Q) / log K,  H = cross-entropy
 With an exact surrogate Q = P this is 1 - H(P) / log K, which depends only on the detector's
 entropy. The range is computed from the predicted distributions of the detectors in the study."""
 import logging

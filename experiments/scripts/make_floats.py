@@ -74,7 +74,7 @@ def _paired_counts(dataset, seed, col_shap, col_lime):
 
 
 def fidelity_table(dataset, seed=42):
-    """Corrected fidelity, with the superseded value shown alongside."""
+    """Neighbourhood fidelity, with the summed-attribution value shown alongside."""
     src = os.path.join(RES, f"fidelity_corrected_{dataset}_seed{seed}.csv")
     df = _merged("fidelity_corrected", dataset, seed)
     if df is None:
@@ -288,7 +288,7 @@ def grid_table(dataset, seed=42):
 \\begin{{table*}}[!tbp]
 \\centering
 \\caption{{\\new{{Fidelity comparison on {pretty} across every evaluation parameter, under the
-corrected protocol. Each cell is LIME advantage, the LIME neighbourhood fidelity minus the SHAP
+fixed-explanation protocol. Each cell is LIME advantage, the LIME neighbourhood fidelity minus the SHAP
 value; positive favours LIME. The ordering does not change at any setting, so the comparison is
 not an artefact of the perturbation scale, the neighbourhood size or the LIME kernel width.}}}}
 \\label{{tab:fidelity_sensitivity_{dataset}}}
@@ -502,7 +502,7 @@ def df_table(dataset, seed=42):
 
     DF is the KL form from Fidelity_corrected._distributional: a surrogate that reproduces
     the detector exactly scores 1.0 on any detector. run_df_legacy_range.py gives the values
-    of the superseded definition.
+    of the cross-entropy definition.
     """
     from scipy.stats import wilcoxon
     src = os.path.join(RES, f"fidelity_paired_{dataset}_seed{seed}.csv")
@@ -777,7 +777,7 @@ def threshold_robustness_table(seed=42):
 
 
 def sigma_sweep_table(dataset, seed=42):
-    """Sensitivity across perturbation magnitudes, corrected models."""
+    """Sensitivity across perturbation magnitudes."""
     import glob
     parts = {}
     base = os.path.join(RES, f"sens_perinstance_{dataset}_seed{seed}.csv")

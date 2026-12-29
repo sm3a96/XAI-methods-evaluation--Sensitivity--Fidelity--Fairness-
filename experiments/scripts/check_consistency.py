@@ -5,7 +5,7 @@ Consistency check of the paper: the tables against the result files.
   1. every seed-42 table is built again by make_floats.py and compared with the paper, row by row
   2. every row of the tables over several splits equals the output of rev_checks.py and rev_r2_tables.py
   3. every figure the paper includes exists
-  4. every \ref has a \label, every \cite has an entry, and no superseded value is left
+  4. every \ref has a \label, every \cite has an entry, and no value of the summed-attribution protocol is left
   5. check_prose_numbers.py passes
   6. check_claims.py passes
 
@@ -42,8 +42,8 @@ PAIRED = {"tab:cicids_performance": ("tab_performance", 1, 4), "tab:sigma_sweep"
 # tables over several splits: label -> rows file
 SPLIT = {"tab:added_checks": "rows_checks", "tab:sources": "rows_sources", "tab:lime_variants": "rows_lime",
          "tab:replacement": "rows_replace", "tab:fidelity_splits": "rows_fid", "tab:class_counts": "rows_class"}
-# Values of the superseded fidelity protocol.
-SUPERSEDED = ["12.68", "4.52", "5.46", "0.986 fidelity", "perfect fidelity", "1.6--10.9", "0.44--5.18", "20.7--"]
+# Values of the summed-attribution fidelity protocol.
+SUMMED_VALUES = ["12.68", "4.52", "5.46", "0.986 fidelity", "perfect fidelity", "1.6--10.9", "0.44--5.18", "20.7--"]
 
 
 def cells(row):
@@ -126,7 +126,7 @@ def main():
     fail += [f"figure {f} is missing" for f in gone]
     print(f"    {len(figs) - len(gone)} of {len(figs)}")
 
-    print("[4] references, citations and superseded values")
+    print("[4] references, citations and summed-attribution values")
     labels = re.findall(r"\\label\{([^}]+)\}", live)
     fail += [f"label {l} is defined twice" for l in {x for x in labels if labels.count(x) > 1}]
     fail += [f"\\ref{{{r}}} has no label" for r in sorted(set(re.findall(r"\\ref\{([^}]+)\}", live)) - set(labels))]
@@ -135,9 +135,9 @@ def main():
     keys = {k.strip() for c in re.findall(r"\\cite[tp]?\{([^}]+)\}", live) for k in c.split(",")}
     entries = set(re.findall(r"@\w+\{\s*([^,\s]+)", bib))
     fail += [f"\\cite{{{k}}} has no entry" for k in sorted(keys - entries)]
-    for s in SUPERSEDED:
+    for s in SUMMED_VALUES:
         if re.search(r"(?<![\d.])" + re.escape(s), live):
-            fail.append(f"superseded value still in the text: {s}")
+            fail.append(f"summed-attribution value in the text: {s}")
     print(f"    {len(set(labels))} labels, {len(keys)} cited entries")
 
     for k, name in ((5, "check_prose_numbers.py"), (6, "check_claims.py")):

@@ -104,7 +104,7 @@ def _distributional(P_true, P_sur):
     """
     Distributional fidelity from the KL divergence.
 
-    The superseded definition used the raw cross-entropy,
+    The cross-entropy definition uses the raw cross-entropy,
         DF = 1 - (1/log K) * H(P_true, P_sur).
     Cross-entropy of a distribution with itself is its entropy, not zero, so under
     that definition an exact surrogate scores 1 - H(P_true)/log K. The score is
@@ -127,7 +127,7 @@ def _distributional(P_true, P_sur):
 
 
 def _distributional_legacy(P_true, P_sur):
-    """The superseded DF definition, kept for comparison."""
+    """The cross-entropy DF definition, kept for comparison."""
     K = P_true.shape[1]
     ce = -(P_true * np.log(np.clip(P_sur, _EPS, None))).sum(axis=1)
     return 1.0 - float(ce.mean()) / np.log(K)

@@ -255,7 +255,7 @@ def _add_fidelity(reg, ds, seed=42):
             reg.add(r.corrected_shap_sd, f"{tag} SHAP NF sd", src)
             reg.add(r.corrected_lime_mean, f"{tag} LIME NF mean", src)
             reg.add(r.corrected_lime_sd, f"{tag} LIME NF sd", src)
-            reg.add(r.legacy_shap_mean, f"{tag} superseded SHAP NF", src)
+            reg.add(r.legacy_shap_mean, f"{tag} summed SHAP NF", src)
             adv = r.corrected_lime_mean - r.corrected_shap_mean
             reg.add(adv, f"{tag} LIME advantage", src)
             advs.append(adv)
@@ -341,7 +341,7 @@ def _add_performance(reg, ds, seed=42):
 
 
 def _add_df_legacy(reg, seed=42):
-    """What the superseded DF definition scores an exact surrogate."""
+    """What the cross-entropy DF definition scores an exact surrogate."""
     src = f"df_legacy_exact_seed{seed}.csv"
     path = os.path.join(RES, src)
     if not os.path.exists(path):

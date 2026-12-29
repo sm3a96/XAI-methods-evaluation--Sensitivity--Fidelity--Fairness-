@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Neighbourhood fidelity under the corrected protocol, with the superseded value beside it."""
+"""Neighbourhood fidelity with the summed-attribution value beside it."""
 import argparse, json, os, sys, time, warnings
 
 # --- paths (results, tables and figures live under 02_Experiments) ---
