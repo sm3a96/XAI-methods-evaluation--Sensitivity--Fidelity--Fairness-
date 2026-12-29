@@ -1,7 +1,7 @@
 """What the XGBoost learning rate actually costs on CICIDS-2017.
 
-Compares eta=0.001 with the library default of 0.3 and writes the accuracies that
-Appendix A cites to results/xgb_learning_rate_cicids_seed42.csv.
+Compares eta=0.001 with the library default of 0.3 and writes the accuracies
+to results/xgb_learning_rate_cicids_seed42.csv.
 """
 import os
 import sys
@@ -21,8 +21,8 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                    "..", "results", "xgb_learning_rate_cicids_seed42.csv")
 
 CONFIGS = [
-    ("earlier_appendix", 100, 0.001),
-    ("earlier_notebook", 300, 0.001),
+    ("low_rate_100", 100, 0.001),
+    ("low_rate_300", 300, 0.001),
     ("default", 100, 0.3),
 ]
 

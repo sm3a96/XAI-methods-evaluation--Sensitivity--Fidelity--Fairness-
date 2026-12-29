@@ -1,4 +1,4 @@
 dataset,seed,config,n_estimators,learning_rate,accuracy,majority_baseline,secs
-cicids,42,earlier_appendix,100,0.001,0.9933,0.3291,8.4
-cicids,42,earlier_notebook,300,0.001,0.9945,0.3291,25.5
+cicids,42,low_rate_100,100,0.001,0.9933,0.3291,8.4
+cicids,42,low_rate_300,300,0.001,0.9945,0.3291,25.5
 cicids,42,default,100,0.3,0.9992,0.3291,9.9

@@ -38,7 +38,7 @@ Detectors: Logistic Regression, Decision Tree, Random Forest and XGBoost. Datase
 | `run_all_axes.py`, `run_xgb_sens_robust.py` | sensitivity and explanation robustness |
 | `run_xgb_sigma_sweep.py` | XGBoost sensitivity at several noise levels |
 | `run_threshold_calibration.py` | agreement between two explanations of the same instance |
-| `rev_run.py`, `rev_core.py`, `rev_checks.py`, `rev_summary.py` | five data splits, realistic noise, class changes, floors, results per class |
+| `rev_run.py`, `rev_core.py`, `rev_checks.py`, `rev_summary.py`, `rev_split_dp.py` | five data splits, realistic noise, class changes, floors, results per class |
 | `rev_data.py`, `rev_release_counts.py`, `rev_overlap.py` | data preparation, record counts, records in both training and test |
 | `rev_without_id_fields.py` | SIMARGL-2022 with and without the identifier fields |
 | `rev_extra.py` | LIME variants |

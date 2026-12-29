@@ -17,12 +17,15 @@ def cells(d, cols, extra=()):                      # mean of the split means
 s = load("sens"); s = s[s.ds.isin(DS) & (s.kind == "gauss")].copy(); s["above"] = 100 * (s.floor_cs > 0.9)
 c = ["dp_pred", "shap_cs", "lime_cs", "shap_cs_diff", "lime_cs_diff", "crn_cs", "above", "shap_cs_pred", "lime_cs_pred", "shap_rho_pred", "lime_rho_pred", "shap_top5_pred", "lime_top5_pred", "floor_cs"]
 g = cells(s, c); T["sources"] = []
+dp = cells(pd.read_csv(f"{R}/rev_split_dp.csv"), ["dp_same", "dp_diff"])      # from rev_split_dp.py
 for ds in DS:
-    T["sources"].append(f"\\multicolumn{{13}}{{l}}{{\\textit{{{DS[ds]}}}}} \\\\")
+    T["sources"].append(f"\\multicolumn{{14}}{{l}}{{\\textit{{{DS[ds]}}}}} \\\\")
     for m in M:
         x = g.loc[(ds, m)]
         n = s[(s.ds == ds) & (s.model == m)].shap_cs_diff.notna().sum(); df = two(x.shap_cs_diff, x.lime_cs_diff) if n >= 10 else "-- & --"      # a mean over fewer than ten instances is not shown
-        T["sources"].append(f"{SH[m]} & {x.dp_pred:.3f} & {df} & {x.crn_cs:.3f} & {x.above:.1f} & {two(x.shap_cs_pred, x.lime_cs_pred)} & {two(x.shap_rho_pred, x.lime_rho_pred)} & {two(x.shap_top5_pred, x.lime_top5_pred)} \\\\")
+        chg = f"{dp.dp_diff[(ds, m)]:.3f}" if n >= 10 else "--"
+        for q in ("dp_same", "dp_diff"): add("sources", ds, m, q, dp.loc[(ds, m), q])
+        T["sources"].append(f"{SH[m]} & {x.dp_pred:.3f} & {dp.dp_same[(ds, m)]:.3f} & {chg} & {df} & {x.crn_cs:.3f} & {x.above:.1f} & {two(x.shap_cs_pred, x.lime_cs_pred)} & {two(x.shap_rho_pred, x.lime_rho_pred)} & {two(x.shap_top5_pred, x.lime_top5_pred)} \\\\")
         for q in c: add("sources", ds, m, q, x[q])
         add("sources", ds, m, "instances with a class change", n)
 add("sources", "", "", "largest rise fixed seed", (g.crn_cs - g.lime_cs).max()); add("sources", "", "", "largest CS fixed seed", g.crn_cs.max())
@@ -42,7 +45,7 @@ l = L.groupby(["ds", "model", "variant"])[["floor", "noise"]].mean(); o = X.grou
 add("lime", "", "", "noise values missing", L.noise.isna().sum())
 for i, z in L[L.noise.isna()].groupby(["ds", "seed", "model", "variant"]).size().items(): add("lime", i[0], i[2], f"missing {i[1]} {i[3]}", z)
 order = [(d, m) for d in DS for m in M]; row = lambda v: " & ".join(f"{v(k):.3f}" for k in order); T["lime"] = []
-for v, lab in (("SHAP", "SHAP"), ("default", "LIME, default"), ("samples_25000", "LIME, 25,000 samples"), ("mean_of_10", "LIME, mean of ten runs"), ("no_discretisation", "LIME, no discretization")):
+for v, lab in (("SHAP", "SHAP"), ("default", "LIME, default"), ("samples_25000", "LIME, 25,000 samples"), ("mean_of_10", "LIME, mean of ten runs"), ("no_discretisation", "LIME, no discretisation")):
     if v != "SHAP": T["lime"].append(f"{lab} & Floor & {row(lambda k: l.loc[(*k, v), 'floor'])} \\\\")
     T["lime"].append(f"{lab if v == 'SHAP' else ''} & Noise & {row(lambda k: l.loc[(*k, v), 'noise'])} \\\\")
     if v in ("SHAP", "default", "no_discretisation"): T["lime"].append(f" & Other & {row(lambda k: o.loc[(*k, v)])} \\\\")
