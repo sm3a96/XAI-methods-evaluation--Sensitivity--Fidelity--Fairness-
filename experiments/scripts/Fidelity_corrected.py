@@ -109,9 +109,8 @@ def _distributional(P_true, P_sur):
     Cross-entropy of a distribution with itself is its entropy, not zero, so under
     that definition an exact surrogate scores 1 - H(P_true)/log K. The score is
     then governed by how confident the detector is rather than by how well the
-    explanation reproduces it: a near-deterministic detector scores near 1 whatever
-    the surrogate does, and an uncertain one is penalised even when the surrogate is
-    exact.
+    explanation reproduces it: an exact surrogate scores near 1 on a
+    near-deterministic detector and lower on an uncertain one.
 
     We use the KL divergence instead, which is the cross-entropy with the true
     distribution's own entropy removed:
