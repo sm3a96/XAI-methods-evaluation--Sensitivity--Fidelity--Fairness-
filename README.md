@@ -42,6 +42,7 @@ Detectors: Logistic Regression, Decision Tree, Random Forest and XGBoost. Datase
 | `rev_data.py`, `rev_release_counts.py`, `rev_overlap.py` | data preparation, record counts, records in both training and test |
 | `rev_without_id_fields.py` | SIMARGL-2022 with and without the identifier fields |
 | `rev_extra.py` | LIME variants |
+| `rev_average.py` | fidelity of the average detector output, compared with LIME |
 | `rev_validity.py` | functions with known gradients |
 | `run_feature_relevance.py` | measured feature relevance |
 | `run_fidelity_correction.py`, `run_fidelity_paired.py` | neighborhood and distributional fidelity |

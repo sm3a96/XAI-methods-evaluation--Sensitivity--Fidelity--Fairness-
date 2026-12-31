@@ -548,6 +548,13 @@ def _add_runtime(reg):
     reg.add(faster.max(), "runtime ratio, largest", name)
 
 
+def _add_average(reg):
+    """Distance in NF between LIME and the mean detector output, written by rev_average.py."""
+    d = pd.read_csv(os.path.join(RES, "rev_average.csv"))
+    gap = (d.lime_nf - d.average_nf).groupby([d.ds, d.model]).mean().abs().max()
+    reg.add(np.ceil(gap * 1000) / 1000, "LIME advantage over the average output, largest NF gap, rounded up", "rev_average.csv")
+
+
 def build(seed=42):
     """The values the paper may state: the seed-42 files, and the files over several splits."""
     reg = Registry()
@@ -566,6 +573,7 @@ def build(seed=42):
     _add_revision_counts(reg)
     _add_split_values(reg)
     _add_runtime(reg)
+    _add_average(reg)
     for ds, k in (("cicids", 11), ("simargl", 3)):
         reg.add(1 - 2 / k, f"{ds} NF lower bound, 1 - 2/K", "derived")
     return reg

@@ -9,6 +9,7 @@ result.
 
 # Values allowed anywhere in the paper. (value, reason)
 DESIGN_CONSTANTS = [
+    (20000, "largest test sample for permutation importance; run_feature_relevance.py --perm-sample"),
     # --- declared evaluation thresholds (Section 4.3) ---
     (0.05, "MAD stability threshold, and the fidelity perturbation sigma"),
     (0.90, "CS stability threshold"),

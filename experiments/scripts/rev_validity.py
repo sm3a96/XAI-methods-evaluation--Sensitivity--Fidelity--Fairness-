@@ -3,7 +3,7 @@ When does phi_j / (x_j - b_j) equal a local slope? Models whose behaviour is kno
 
 For an additive model f = sum g_j(x_j) with independent background, phi_j = g_j(x_j) - E[g_j(B_j)].
   linear         phi_j / (x_j - b_j) = beta_j when b is the background mean: exact
-  additive       a secant slope from b_j to x_j, not the derivative at x_j
+  additive       in general neither the derivative at x_j nor the secant slope from b_j to x_j
   interaction    the product x1*x2 is shared between features, so neither slope is a derivative
   step (tree)    the derivative is zero almost everywhere, the ratio is not
 Exact Shapley values are enumerated over all coalitions with a 200-row background.

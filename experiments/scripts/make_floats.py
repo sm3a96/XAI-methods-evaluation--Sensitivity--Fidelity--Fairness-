@@ -814,8 +814,7 @@ def sigma_sweep_table(dataset, seed=42):
 \\caption{{\\new{{Mean cosine similarity across perturbation magnitudes on {pretty}, all four
 detectors. SHAP holds the higher value at every magnitude on every
 detector, so the sensitivity ordering is not an artefact of the $\\sigma$ we chose. Both methods
-decline as $\\sigma$ grows, which is expected: a wider neighbourhood is harder for any explanation to
-track.}}}}
+decline as $\\sigma$ grows.}}}}
 \\label{{tab:sigma_sweep_{ds}}}
 \\resizebox{{\\linewidth}}{{!}}{{%%
 \\begin{{tabular}}{{llcccc}}
